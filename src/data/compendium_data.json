@@ -2286,7 +2286,7 @@
       "v4000_score": 0.75964,
       "residency_math": "124 cr total | Max 60 transfer credits (Campus AABA + transferable Bio/Chem/Physics prereqs) + 72 Columbia cr across 5 sem (~14-15 cr/sem) + 2 summers = 132 total cr (>=124 cr & >=64 in residence).",
       "math_major_verdict": "Major: Economics-Mathematics B.A. (joint major fulfills BOTH rigorous Econ theory AND upper-div Math Analysis/Probability/Stats without bloating past 2.5 yrs!). Adding a separate standalone Math major requires +5 extra 3000/4000 Math electives (+1 yr); Econ-Math + PhD Macro/Metrics + Topology hits 100% of SIEPR/Stanford PhD signals.",
-      "bioe_prereq_strategy": "Transfer Gen Chem I / Intro Bio / Physics I via accredited CC/Campus before matriculation (or take in Summer 1 / Summer 2) + complete MATH UN1201 (Multivariable), UN2010 (LinAlg), UN2030 (ODEs), COMS W1004/W3134 (CS/Programming) in residence -> 100% ready for Stanford Grad Auth MS Bioengineering!",
+      "bioe_prereq_strategy": "Campus Inc. AABA covers Calc I + Stats + Micro/Macro (NO Calc II/III or Science Labs yet), so complete MATH UN1201 (Multi), UN2010 (LinAlg), UN2030 (ODEs), COMS W3134 (CS), plus Gen Bio I + Gen Chem I + Physics I in Summer 1 / Summer 2 / electives -> 100% ready for Stanford Grad Auth MS Bioengineering inside 2.5-3.0 yrs!",
       "sv_academy_deferral": "YES \u2014 Columbia GS permits 1\u20132 yr deferred enrollment. Start SV Academy SDR Monday (2 wks M\u2013F -> Jan Meta/Apple/NVIDIA SDR interviews -> 3 mo $2,500/mo + comm -> $70\u201390k + comm), save ~$135k\u2013$145k over 2 yrs before arriving debt-free.",
       "faculty_ra_lor": {
         "faculty": [
@@ -2301,17 +2301,12 @@
       },
       "terms": [
         {
-          "term": "Transfer Credit Bank (Pre-Matric, <=60 cr)",
-          "credits": "60 cr (max)",
+          "term": "Transfer Credit Bank (Campus Inc. AABA, <=60 cr)",
+          "credits": "Up to 60 cr (est. 30-45 cr accepted)",
           "courses": [
             {
-              "code": "Campus AABA + Calc I/II",
-              "role": "Clears Calc I/II & GS general electives",
-              "bioe": true
-            },
-            {
-              "code": "Intro Micro / Macro + Gen Bio I + Gen Chem I + Physics I (w/ Lab)",
-              "role": "Reduces in-residence Gen Ed + satisfies Stanford BioE core lab sciences before Day 1",
+              "code": "Campus AABA Core (Calc I, Stats, Micro/Macro, Accounting, Applied Entrepreneurship, Writing)",
+              "role": "Clears Calc I & GS distribution/general electives (NO Calc II or Lab Sciences pre-transfer)",
               "bioe": true
             }
           ]
@@ -2326,8 +2321,8 @@
               "bioe": false
             },
             {
-              "code": "MATH UN1201 Calculus III (Multivariable)",
-              "role": "Econ-Math + BioE Core",
+              "code": "MATH UN1102 Calc II -> MATH UN1201 Calc III (or take Calc II Summer)",
+              "role": "Required after Calc I for Econ-Math + BioE",
               "bioe": true
             },
             {
@@ -2478,7 +2473,7 @@
       "v4000_score": 0.75891,
       "residency_math": "36 Yale course credits total | Up to 18 transfer cr (leaving min 18 in residence; 5 semesters \u00d7 4.5 cr + 2 summers = 22.5\u201325.5 Yale cr -> clears 36+ easily with zero 5.5-cr overload risk).",
       "math_major_verdict": "YES to Double Major / Track Feasibility: Yale EWSP allows unlimited GSAS courses. Doing **Economics B.A. + Mathematics Intensive Track** (MATH 1200, 2250, 2460, 2550, 2560, 4300 + Topology/Prob) fits inside 2.5 yrs IF sciences for BioE are front-loaded/transferred; adding a full 14-cr English major would add 1 yr -> keep Creative Writing Poetry as concentrated workshops (`ENGL 2421`, `3421`, `4421`).",
-      "bioe_prereq_strategy": "Transfer Calc I, Intro Bio, Gen Chem I, Physics I (or place/take in Summer) + complete MATH 1200 (Multi), MATH 2250 (LinAlg), MATH 2460 (ODEs), CPSC 2230 (Data Structures/C) -> meets all Stanford MS BioE core competencies.",
+      "bioe_prereq_strategy": "Campus Inc. AABA brings Calc I + Stats + Micro/Macro (no Calc II/lab sciences yet), so take MATH 1150 (Calc II), MATH 1200 (Multi), MATH 2250 (LinAlg), MATH 2460 (ODEs), CPSC 2230, plus Bio/Chem/Physics labs across Term 1-5 & Summers -> clears all Stanford MS BioE prereqs!",
       "sv_academy_deferral": "YES \u2014 Yale EWSP allows approved 1\u20132 yr deferral. Complete SV Academy SDR M\u2013F -> Meta/Apple/NVIDIA SDR earnings to self-fund personal runway.",
       "faculty_ra_lor": {
         "faculty": [
@@ -2493,12 +2488,12 @@
       },
       "terms": [
         {
-          "term": "Transfer Bank (<=18 cr EWSP)",
-          "credits": "18 cr",
+          "term": "Transfer Bank (Campus Inc. AABA <=18 cr EWSP)",
+          "credits": "Up to 18 cr",
           "courses": [
             {
-              "code": "Campus AABA + Calc I + Intro Bio + Gen Chem I + Physics I",
-              "role": "Clears distribution & BioE foundational sciences",
+              "code": "Campus AABA (Calc I, Stats, Micro/Macro, Business, Applied Entrepreneurship)",
+              "role": "Clears Calc I & distributional electives (NO Calc II/labs pre-transfer)",
               "bioe": true
             }
           ]
@@ -2640,7 +2635,7 @@
       "v4000_score": 0.75637,
       "residency_math": "120 cr total (>=100 cr in A&S, max 20 non-A&S such as CS/ORIE/BioE!) | Max 60 transfer credits + 72 Cornell credits over 5 sem + 2 summers -> 132 cr.",
       "math_major_verdict": "YES \u2014 Econ + Math Double Major is highly streamlined at Cornell A&S because MATH 4130/4140/4710/4720 overlap cleanly with both Quantitative Econ and A&S 100-credit residency.",
-      "bioe_prereq_strategy": "CRITICAL A&S CAP WATCH: Non-A&S credits (Engineering ORIE/CS/BME) are capped at 20 credits! Keep CS/ORIE/BioE inside A&S where possible (`MATH 2930` is ENGR -> use A&S `MATH 2210/2220` + A&S `BIOMG 1350`, `CHEM 2070`, `PHYS 1112`/`2207`, `CS 1110/2110` cross-listed in A&S!) so you NEVER trip the 20-credit non-A&S wall!",
+      "bioe_prereq_strategy": "Campus Inc. AABA clears Dyson/A&S Calc I + Stats + Micro/Macro! CRITICAL A&S CAP WATCH: Non-A&S credits (Engineering ORIE/CS/BME) are capped at 20 credits! Take Calc II (MATH 1120) -> Multi (MATH 2220) + LinAlg (MATH 2210) + A&S Bio (BIOMG 1350), Chem (CHEM 2070), Physics (PHYS 2207) & CS 1110/2110 inside A&S so you NEVER trip the 20-credit non-A&S wall!",
       "sv_academy_deferral": "YES \u2014 Request 1\u20132 yr gap/deferral post-acceptance to complete SV Academy SDR -> Meta/Apple/NVIDIA SDR income.",
       "faculty_ra_lor": {
         "faculty": [
@@ -2655,12 +2650,12 @@
       },
       "terms": [
         {
-          "term": "Transfer Bank (<=60 cr)",
-          "credits": "60 cr",
+          "term": "Transfer Bank (Campus Inc. AABA <=60 cr)",
+          "credits": "Campus AABA",
           "courses": [
             {
-              "code": "Campus AABA + Calc I/II + Gen Chem I (CHEM 2070) + Bio I + Physics I",
-              "role": "Front-loads A&S distribution & BioE STEM prereqs",
+              "code": "Campus AABA (Calc I, Stats, Micro/Macro, Accounting, Business, Applied Entrepreneurship)",
+              "role": "Satisfies ALL Dyson mandatory prereqs (Calc I, Stats, Micro, Macro) prior to entry",
               "bioe": true
             }
           ]
@@ -2974,7 +2969,7 @@
       "v4000_score": 0.72457,
       "residency_math": "128 cr total | Max 64 transfer credits + 72\u201380 NYU cr over 5 sem + 2 summers -> 136\u2013144 cr (>=128). Joint Econ-Math major = 18 courses (9 Econ Theory + 9 Math).",
       "math_major_verdict": "Built-In Joint **Economics & Mathematics B.A.** (18 courses) is ALREADY a full Math + Econ joint major! Adding Courant `MATH-GA` graduate analysis requires `A` in `MATH-UA 325` + `3.65` Math GPA, and `ECON-GA` requires DUS approval.",
-      "bioe_prereq_strategy": "Transfer up to 64 cr including Intro Bio / Gen Chem I / Calc-based Physics I (`Campus.edu` + CC), then take `MATH-UA 123` (Calc III), `MATH-UA 140` (LinAlg), `MATH-UA 262` (ODEs), `CSCI-UA 102` (Data Structures) at NYU -> full Stanford BioE readiness inside 2.5 yrs.",
+      "bioe_prereq_strategy": "Campus Inc. AABA covers Calc I + Stats + Micro/Macro (no Calc II/III or labs yet), so complete MATH-UA 122 (Calc II), 123 (Multi), 140 (LinAlg), 262 (ODEs), CSCI-UA 102 + Bio/Chem/Physics labs across 2.5-3.0 yrs at NYU -> full Stanford BioE readiness.",
       "sv_academy_deferral": "CRITICAL CONSTRAINT: NYU CAS **does NOT permit transfer enrollment deferrals**. Must weigh losing SV Academy 1\u20132 yr SDR savings vs full-aid comparison.",
       "faculty_ra_lor": {
         "faculty": [
@@ -2989,12 +2984,12 @@
       },
       "terms": [
         {
-          "term": "Transfer Bank (<=64 cr)",
-          "credits": "64 cr (max)",
+          "term": "Transfer Bank (Campus Inc. AABA <=64 cr)",
+          "credits": "Campus AABA",
           "courses": [
             {
-              "code": "Campus AABA + Calc I/II + Intro Bio + Gen Chem I + Physics I",
-              "role": "Transfers 64 cr toward 128-cr B.A. + BioE science core",
+              "code": "Campus AABA (Calc I, Stats, Micro/Macro, Business, Applied Entrepreneurship)",
+              "role": "Clears Calc I & electives toward 128-cr B.A.",
               "bioe": true
             }
           ]
