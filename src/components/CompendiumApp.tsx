@@ -27,23 +27,54 @@ export default function CompendiumApp() {
   const [newTitle, setNewTitle] = useState("");
   const [newTier, setNewTier] = useState("Apex Tier");
   const [newNotes, setNewNotes] = useState("");
+  const [domainNotes, setDomainNotes] = useState<Record<string, string>>({});
+  const [saveMsg, setSaveMsg] = useState("");
 
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved) setCustomEntries(JSON.parse(saved));
-    } catch {
-      // ignore storage errors
-    }
+    (async () => {
+      try {
+        const res = await fetch("/api/state", { cache: "no-store" });
+        if (res.ok) {
+          const d = await res.json();
+          setCustomEntries(d.customEntries || []);
+          setDomainNotes(d.domainNotes || {});
+          return;
+        }
+      } catch {
+        // fallback to local
+      }
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) setCustomEntries(JSON.parse(saved));
+      } catch {
+        // ignore storage errors
+      }
+    })();
   }, []);
 
-  const saveEntries = (next: CustomEntry[]) => {
-    setCustomEntries(next);
+  const persistState = async (nextEntries: CustomEntry[], nextNotes: Record<string, string>) => {
+    setCustomEntries(nextEntries);
+    setDomainNotes(nextNotes);
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(nextEntries));
     } catch {
       // ignore
     }
+    try {
+      setSaveMsg("Saving...");
+      const res = await fetch("/api/state", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ customEntries: nextEntries, domainNotes: nextNotes }),
+      });
+      setSaveMsg(res.ok ? "Saved privately" : "Saved locally");
+    } catch {
+      setSaveMsg("Saved locally");
+    }
+  };
+
+  const saveEntries = (next: CustomEntry[]) => {
+    void persistState(next, domainNotes);
   };
 
   const addCustomEntry = (e: React.FormEvent) => {
@@ -150,7 +181,8 @@ export default function CompendiumApp() {
               <strong>{rec.telemetry_after.active_pods}</strong>
             </p>
           </div>
-          <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center" }}>
+            {saveMsg && <span style={{ fontSize: 12, color: "var(--green)" }}>{saveMsg}</span>}
             <button
               onClick={exportCompendiumJson}
               style={{
@@ -164,6 +196,23 @@ export default function CompendiumApp() {
               }}
             >
               Export Updated JSON
+            </button>
+            <button
+              onClick={async () => {
+                await fetch("/api/auth/logout", { method: "POST" });
+                window.location.href = "/login";
+              }}
+              style={{
+                background: "#1c2438",
+                color: "var(--text)",
+                border: "1px solid var(--border)",
+                padding: "9px 14px",
+                borderRadius: 8,
+                fontSize: 13,
+                fontWeight: 600,
+              }}
+            >
+              Sign Out
             </button>
           </div>
         </div>
