@@ -3,7 +3,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import rawData from "@/data/compendium_data.json";
 
-type TabKey = "lifestyle" | "gaps" | "mundane" | "economics" | "schedules";
+type TabKey = "lifestyle" | "gaps" | "mundane" | "sanctuaries" | "economics" | "schedules";
 
 interface CustomEntry {
   id: string;
@@ -233,6 +233,7 @@ export default function CompendiumApp() {
                 ["lifestyle", `Prior v*00 Archive (${rawData.prior_archived_domains.length} Canons)`],
                 ["gaps", "20 Macro Luxury Gaps (Jets, Dining, Spas, Museums)"],
                 ["mundane", `24 Everyday Luxury Rituals (Toothpaste, Wipes, PJs...)`],
+                ["sanctuaries", `Sanctuaries, 20 Churches, 20 Clubs & 5 Wardrobes`],
                 ["economics", "Top 100 Frontier Economics + 6-Stage Plan"],
                 ["schedules", "5-School Shortest SIEPR / Fed + BioE Schedules"],
               ] as [TabKey, string][]
@@ -478,6 +479,87 @@ export default function CompendiumApp() {
               </div>
             ))}
           </div>
+        </div>
+      )}
+
+      {/* TAB 2C: SCHOOL NEIGHBORHOODS, TOP 10 GLOBAL CITIES + 20 CHURCHES + 20 CLUBS + 5 WARDROBES */}
+      {tab === "sanctuaries" && (
+        <div style={{ display: "grid", gap: 22 }}>
+          <section>
+            <h2 style={{ margin: "0 0 10px", color: "var(--gold)", fontSize: 19 }}>5 Transfer Schools — Unlimited-Budget Study Neighborhoods</h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(380px, 1fr))", gap: 12 }}>
+              {(rawData.school_neighborhoods_5 ?? []).filter((s) => !search.trim() || JSON.stringify(s).toLowerCase().includes(search.toLowerCase())).map((s) => (
+                <div key={s.id} style={{ background: "var(--panel)", border: "1px solid var(--border)", borderRadius: 10, padding: 14 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "var(--gold)", fontWeight: 700 }}>
+                    <span>#{s.rank} • {s.school}</span>
+                    <span>v4000: {s.v4000_score.toFixed(4)}</span>
+                  </div>
+                  <h3 style={{ margin: "6px 0", fontSize: 15.5 }}>{s.primary_neighborhood}</h3>
+                  <div style={{ fontSize: 12.5, color: "var(--accent)", marginBottom: 4 }}>{s.walk_commute}</div>
+                  <div style={{ fontSize: 12.5, color: "var(--muted)" }}>{s.why_best}</div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section>
+            <h2 style={{ margin: "0 0 10px", color: "var(--gold)", fontSize: 19 }}>Top 10 Global Cities, Micro-Neighborhoods, 20 Churches &amp; 20 Clubs / Non-Profits</h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(420px, 1fr))", gap: 12 }}>
+              {(rawData.global_sanctuaries_10 ?? []).filter((g) => !search.trim() || JSON.stringify(g).toLowerCase().includes(search.toLowerCase())).map((g) => (
+                <div key={g.id} style={{ background: "var(--panel)", border: "1px solid var(--border)", borderRadius: 10, padding: 15 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "var(--gold)", fontWeight: 700 }}>
+                    <span>#{g.rank} • {g.city}</span>
+                    <span>v4000: {g.v4000_score.toFixed(4)}</span>
+                  </div>
+                  <div style={{ fontWeight: 700, fontSize: 15, margin: "6px 0" }}>{g.neighborhood}</div>
+                  <div style={{ fontSize: 12.5, color: "var(--muted)", marginBottom: 8 }}>{g.why_live_here}</div>
+                  <div style={{ fontSize: 12, marginBottom: 6 }}>
+                    <strong style={{ color: "var(--green)" }}>2 Nearby Historic Churches:</strong>
+                    <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>{g.churches.map((c: string, i: number) => <li key={i}>{c}</li>)}</ul>
+                  </div>
+                  <div style={{ fontSize: 12 }}>
+                    <strong style={{ color: "var(--accent)" }}>2 Nearby Clubs, Societies &amp; Non-Profits:</strong>
+                    <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>{g.clubs_orgs.map((c: string, i: number) => <li key={i}>{c}</li>)}</ul>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section>
+            <h2 style={{ margin: "0 0 10px", color: "var(--gold)", fontSize: 19 }}>5 Complete Wardrobes/Outfits + Daily Repeatability Rules</h2>
+            <div style={{ display: "grid", gap: 12, marginBottom: 18 }}>
+              {(rawData.five_outfits_canon ?? []).map((f) => (
+                <div key={f.id} style={{ background: "var(--panel)", border: "1px solid var(--border)", borderRadius: 10, padding: 15 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "var(--gold)", fontWeight: 700 }}>
+                    <span>#{f.rank} • {f.id}</span>
+                    <span>v4000: {f.v4000_score.toFixed(4)}</span>
+                  </div>
+                  <h3 style={{ margin: "6px 0", fontSize: 16.5 }}>{f.outfit_name}</h3>
+                  <div style={{ fontSize: 12.5, color: "var(--green)", marginBottom: 8 }}><strong>Repeatability &amp; Care Rule:</strong> {f.repeatability_rule}</div>
+                  <ul style={{ margin: "0 0 8px", paddingLeft: 18, fontSize: 13 }}>{f.pieces.map((p: string, i: number) => <li key={i}>{p}</li>)}</ul>
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: 8 }}>
+                    {Object.entries(f.optimal_counts).map(([k, v]) => (
+                      <div key={k} style={{ background: "var(--panel2)", borderRadius: 8, padding: 8, fontSize: 12 }}>
+                        <strong style={{ color: "var(--accent)" }}>{k}:</strong> {String(v)}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div style={{ background: "var(--panel)", border: "1px solid var(--gold)", borderRadius: 12, padding: 15 }}>
+              <h3 style={{ margin: "0 0 10px", color: "var(--gold)", fontSize: 16 }}>Master Primary + Backup Wardrobe Unit Matrix</h3>
+              <div style={{ display: "grid", gap: 8 }}>
+                {(rawData.wardrobe_quantity_matrix ?? []).map((w, idx) => (
+                  <div key={idx} style={{ background: "var(--panel2)", borderRadius: 8, padding: 10, fontSize: 12.5 }}>
+                    <strong>{w.item}</strong> — <span style={{ color: "var(--green)" }}>{w.total}</span> ({w.primary_qty} + {w.backup_qty}) • <span style={{ color: "var(--muted)" }}>{w.repeat_rule}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
         </div>
       )}
 

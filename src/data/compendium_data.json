@@ -4211,6 +4211,575 @@
       "rank": 24
     }
   ],
+  "school_neighborhoods_5": [
+    {
+      "id": "SN-PRI",
+      "school": "Princeton University \u2014 Princeton, NJ",
+      "primary_neighborhood": "Western Section / Battle Road & Library Place Estate (Elm Club / Nassau / Mercer St enclave)",
+      "walk_commute": "3\u20137 min walk directly across Alexander/University Pl to Bendheim Center, Julis Romo Rabinowitz & Fine Hall",
+      "why_best": "Quiet tree-lined stone mansions bordered by Princeton Battlefield woods & Delaware Canal towpath for long Zone-2 runs; St. Paul's & Aquinas Institute right off Nassau.",
+      "score_inputs": [
+        0.99,
+        0.97,
+        0.98,
+        0.98,
+        0.97,
+        0.98
+      ],
+      "v4000_score": 0.93936,
+      "nn_utility": 0.92458,
+      "hjb_safety": 0.94882,
+      "rank": 1
+    },
+    {
+      "id": "SN-COL",
+      "school": "Columbia University (GS) \u2014 New York, NY",
+      "primary_neighborhood": "Morningside Heights Historic Pre-War Mansion / Riverside Drive Penthouse (or Upper West Side West 70s\u201380s Limestone Townhouse)",
+      "walk_commute": "2\u20138 min walk along Riverside Park to Fayerweather / Hamilton / Butler Library",
+      "why_best": "Direct Hudson River greenway for morning Zone-2 runs, 1-block access to PER / Woodford / Ng seminars, quiet pre-war acoustics, Corpus Christi Parish steps away.",
+      "score_inputs": [
+        0.98,
+        0.96,
+        0.97,
+        0.95,
+        0.96,
+        0.94
+      ],
+      "v4000_score": 0.93141,
+      "nn_utility": 0.92317,
+      "hjb_safety": 0.93578,
+      "rank": 2
+    },
+    {
+      "id": "SN-NYU",
+      "school": "New York University (CAS / Courant) \u2014 New York, NY",
+      "primary_neighborhood": "Greenwich Village Gold Coast (Washington Square North / Fifth Ave below 12th St Private Townhouse) or Quiet Cobblestone Tribeca",
+      "walk_commute": "1\u20135 min walk directly across Washington Square Park to Courant (Warren Weaver Hall) & Econ (19 W 4th St)",
+      "why_best": "Gated courtyard privacy directly beside Courant MATH-GA classrooms, Washington Square morning stillness, 10 min downtown access to NY Fed.",
+      "score_inputs": [
+        0.98,
+        0.97,
+        0.95,
+        0.94,
+        0.98,
+        0.94
+      ],
+      "v4000_score": 0.93121,
+      "nn_utility": 0.92412,
+      "hjb_safety": 0.93518,
+      "rank": 3
+    },
+    {
+      "id": "SN-YAL",
+      "school": "Yale University (EWSP) \u2014 New Haven, CT",
+      "primary_neighborhood": "East Rock / Prospect Hill Mansion Corridor (Prospect St, Edgehill Rd, St. Ronan St)",
+      "walk_commute": "5\u201310 min leafy walk past Hillhouse Ave down to Tobin Center & Kline Tower",
+      "why_best": "Quiet professorial manor street next to East Rock Park trails, St. Mary's Priory Church & St. Thomas More Catholic Chapel within walking distance, serene graduate study atmosphere.",
+      "score_inputs": [
+        0.97,
+        0.95,
+        0.96,
+        0.98,
+        0.94,
+        0.96
+      ],
+      "v4000_score": 0.93117,
+      "nn_utility": 0.91714,
+      "hjb_safety": 0.94347,
+      "rank": 4
+    },
+    {
+      "id": "SN-COR",
+      "school": "Cornell University (A&S / Dyson) \u2014 Ithaca, NY",
+      "primary_neighborhood": "Cayuga Heights (Hanshaw Rd / Sunset Dr Lake-View Architectural Estate) or Cornell Heights (Fall Creek Gorge Stone Tudor)",
+      "walk_commute": "5\u20138 min walk across Thurston Ave Bridge to Arts Quad, Uris Hall & Warren Hall",
+      "why_best": "Private gorge views, zero urban noise distraction during 1st-year PhD Econometrics problem sets, immediate access to Sapsucker Woods & Beebe Lake trails.",
+      "score_inputs": [
+        0.94,
+        0.93,
+        0.97,
+        0.99,
+        0.93,
+        0.97
+      ],
+      "v4000_score": 0.92741,
+      "nn_utility": 0.90992,
+      "hjb_safety": 0.94716,
+      "rank": 5
+    }
+  ],
+  "global_sanctuaries_10": [
+    {
+      "id": "GLOB-01",
+      "city": "Palo Alto / Woodside (Silicon Valley & Stanford, USA)",
+      "neighborhood": "Old Palo Alto (Southgate / Crescent Park Compound) & Woodside Horse Country Redwoods",
+      "why_live_here": "Steps to Stanford SIEPR, Bioengineering labs, AI founders & Pacific redwoods with mild year-round outdoor training climate.",
+      "churches": [
+        "St. Thomas Aquinas Catholic Church (Waverley St, Old Palo Alto \u2014 historic 1902 carpenter-Gothic parish)",
+        "St. Ann Chapel (Melville Ave, Palo Alto \u2014 intimate historic Clare Boothe Luce sanctuary)"
+      ],
+      "clubs_orgs": [
+        "The University Club of Palo Alto (academic, founder & tennis/swim fellowship)",
+        "Stanford Faculty Club & SIEPR/IPL Refugee-Science Mentorship Circle (policy, philanthropy & visiting research)"
+      ],
+      "score_inputs": [
+        0.99,
+        0.98,
+        0.99,
+        0.97,
+        0.99,
+        0.98
+      ],
+      "v4000_score": 0.94131,
+      "nn_utility": 0.92757,
+      "hjb_safety": 0.94853,
+      "rank": 1
+    },
+    {
+      "id": "GLOB-02",
+      "city": "Zurich (Switzerland)",
+      "neighborhood": "Z\u00fcrichberg / Enge & K\u00fcsnacht (Gold Coast Hillside Lake-View Villa)",
+      "why_live_here": "Global capital sovereignty, ETH Zurich mathematics proximity, zero-friction alpine air, discreet governance & clean infrastructure.",
+      "churches": [
+        "Liebfrauenkirche (Z\u00fcrichberg border \u2014 monumental Catholic parish famed for Gregorian/sacred choral liturgy)",
+        "St. Antonius Catholic Church (Sankt Anton in Hottingen/Z\u00fcrichberg foothills)"
+      ],
+      "clubs_orgs": [
+        "Baur au Lac Club / Savoy Zunfthaus zur Meisen (classic Zurich finance & diplomatic table)",
+        "Schweizerischer Alpen-Club (SAC Uto) & Gesellschaft zu Fraum\u00fcnster / ETH Friends Foundation"
+      ],
+      "score_inputs": [
+        0.98,
+        0.99,
+        0.97,
+        0.99,
+        0.96,
+        0.99
+      ],
+      "v4000_score": 0.93973,
+      "nn_utility": 0.92286,
+      "hjb_safety": 0.95181,
+      "rank": 2
+    },
+    {
+      "id": "GLOB-06",
+      "city": "Tokyo (Japan)",
+      "neighborhood": "Minato-ku (Moto-Azabu / Shirokanedai) & Shibuya (Shoto)",
+      "why_live_here": "Peerless safety, tactile craft (Kimura glass, Suwada, Imabari, sushi kaiseki), serene temples & high-trust societal order.",
+      "churches": [
+        "Azabu Catholic Church \u2014 Sacred Heart of Jesus (Minato-ku Nishiazabu \u2014 est. 1882)",
+        "St. Ignatius Church (Kojimachi / Yotsuya \u2014 Jesuit flagship with multilingual masses & Franciscan Chapel Center Roppongi)"
+      ],
+      "clubs_orgs": [
+        "Tokyo American Club (Azabudai Hills athletic & global fellowship) / Roppongi Hills Club",
+        "International House of Japan (I-House Roppongi \u2014 scholarly library & U.S.-Japan research fellows)"
+      ],
+      "score_inputs": [
+        0.97,
+        0.98,
+        0.96,
+        0.98,
+        0.95,
+        0.98
+      ],
+      "v4000_score": 0.93554,
+      "nn_utility": 0.92007,
+      "hjb_safety": 0.94942,
+      "rank": 3
+    },
+    {
+      "id": "GLOB-03",
+      "city": "New York City (Manhattan, USA)",
+      "neighborhood": "Upper East Side Gold Coast (East 70s off Fifth/Park) or Greenwich Village North",
+      "why_live_here": "Unmatched concentration of NY Fed, Columbia/NYU seminars, Carnegie Hall/Met Opera, Frick/Met Museum, and global institutional liquidity.",
+      "churches": [
+        "Church of St. Vincent Ferrer (Lexington & 66th St \u2014 soaring Dominican Gothic & schola cantorum)",
+        "Church of St. Jean Baptiste / St. Ignatius Loyola (Park Ave & 84th \u2014 sacred choral & intellectual Jesuit heritage)"
+      ],
+      "clubs_orgs": [
+        "The Century Association / University Club of New York (54th & 5th \u2014 scholarly/arts fellowship & vast private library)",
+        "Council on Foreign Relations (Harold Pratt House, E 68th St) & Frick Fellows / Robin Hood Refugee Grantmaking"
+      ],
+      "score_inputs": [
+        0.99,
+        0.97,
+        0.99,
+        0.93,
+        0.98,
+        0.94
+      ],
+      "v4000_score": 0.9341,
+      "nn_utility": 0.92862,
+      "hjb_safety": 0.93511,
+      "rank": 4
+    },
+    {
+      "id": "GLOB-05",
+      "city": "Vienna (Austria)",
+      "neighborhood": "Innere Stadt (1st District Palais) & D\u00f6bling (Grinzing Vineyard Hill)",
+      "why_live_here": "Musikverein, Staatsoper, University of Vienna (Menger/Hayek heritage) & Kunsthistorisches Museum \u2014 ties directly into your Princeton/NYU German coursework.",
+      "churches": [
+        "St. Stephen's Cathedral (Stephansdom \u2014 Stephansplatz Gothic mother church)",
+        "St. Peter's Church (Peterskirche, Petersplatz \u2014 Baroque Opus Dei parish + daily organ concerts)"
+      ],
+      "clubs_orgs": [
+        "Gesellschaft der Musikfreunde in Wien (Musikverein Patron Society)",
+        "Wiener Wissenschafts-, Forschungs- und Technologiefonds (WWTF) & St. Johanns Club"
+      ],
+      "score_inputs": [
+        0.96,
+        0.98,
+        0.97,
+        0.97,
+        0.95,
+        0.97
+      ],
+      "v4000_score": 0.93399,
+      "nn_utility": 0.92013,
+      "hjb_safety": 0.94676,
+      "rank": 5
+    },
+    {
+      "id": "GLOB-04",
+      "city": "London (United Kingdom)",
+      "neighborhood": "Mayfair (Mount St / Grosvenor Sq) & Belgravia (Eaton Square)",
+      "why_live_here": "St. James's bespoke tailoring, LSE/Oxford corridor, British Museum & Wigmore Hall chamber music within one walkable square mile.",
+      "churches": [
+        "Church of the Immaculate Conception \u2014 Farm Street (Mayfair \u2014 premier Jesuit parish & polyphony choir)",
+        "Brompton Oratory (South Kensington border \u2014 Oratorian Latin Mass heritage & baroque grandeur)"
+      ],
+      "clubs_orgs": [
+        "The Athen\u00e6um Club / Reform Club (Pall Mall \u2014 historic Fellows, Nobelists, writers & scholars)",
+        "The Savile Club (Brook St Mayfair) & Royal Society / LSE Philanthropy Circle"
+      ],
+      "score_inputs": [
+        0.97,
+        0.96,
+        0.98,
+        0.95,
+        0.97,
+        0.95
+      ],
+      "v4000_score": 0.93255,
+      "nn_utility": 0.92302,
+      "hjb_safety": 0.93955,
+      "rank": 6
+    },
+    {
+      "id": "GLOB-10",
+      "city": "Singapore",
+      "neighborhood": "Nassim Road / Tanglin Good-Class Bungalow & Bukit Timah",
+      "why_live_here": "Asia-Pacific financial hub (same time-zone node as your Singapore VeloTrade AWS edge), ultra-low tax, spotless security & Botanical Gardens trails.",
+      "churches": [
+        "Cathedral of the Good Shepherd (Civic District \u2014 Singapore's oldest Roman Catholic cathedral)",
+        "Church of St. Ignatius (Victoria Park Rd, Bukit Timah \u2014 right inside residential sanctuary belt)"
+      ],
+      "clubs_orgs": [
+        "Tanglin Club (Stevens Rd \u2014 premier heritage social, squash, pool & library club)",
+        "Singapore Island Country Club (SICC) & National University of Singapore / Rajaratnam Policy Circle"
+      ],
+      "score_inputs": [
+        0.96,
+        0.96,
+        0.95,
+        0.97,
+        0.96,
+        0.97
+      ],
+      "v4000_score": 0.93159,
+      "nn_utility": 0.91744,
+      "hjb_safety": 0.9464,
+      "rank": 7
+    },
+    {
+      "id": "GLOB-07",
+      "city": "Boston / Cambridge (Massachusetts, USA)",
+      "neighborhood": "Back Bay (Commonwealth Ave Mall Townhouse) & Beacon Hill / Brattle St Cambridge",
+      "why_live_here": "NBER HQ, MIT/Harvard/Charles River rowing corridor, Boston Symphony Orchestra & dense biomedical longevity labs.",
+      "churches": [
+        "St. Cecilia Parish (Belvidere St, Back Bay \u2014 1888 Romanesque Catholic parish, renowned music)",
+        "St. Paul Parish (Bow St, Harvard Square Cambridge \u2014 St. Paul's Choir School sacred polyphony)"
+      ],
+      "clubs_orgs": [
+        "The Union Club of Boston (Park St, Beacon Hill) / Somerset Club",
+        "Union Boat Club (Charles River Sculling) & NBER / American Academy of Arts and Sciences Patronage"
+      ],
+      "score_inputs": [
+        0.97,
+        0.95,
+        0.98,
+        0.95,
+        0.96,
+        0.95
+      ],
+      "v4000_score": 0.93113,
+      "nn_utility": 0.92149,
+      "hjb_safety": 0.93956,
+      "rank": 8
+    },
+    {
+      "id": "GLOB-08",
+      "city": "San Francisco (California, USA)",
+      "neighborhood": "Pacific Heights (Gold Coast Broadway Manor) & Presidio Heights",
+      "why_live_here": "10 min to Crissy Field / Marin Headlands trail running & Golden Gate, global AI startup center with Bay microclimate views.",
+      "churches": [
+        "St. Dominic's Catholic Church (Steiner & Bush \u2014 Gothic Dominican priory near Pacific Heights)",
+        "Star of the Sea / Sts. Peter & Paul Church (North Beach / Sea Cliff heritage)"
+      ],
+      "clubs_orgs": [
+        "The Pacific-Union Club / University Club of San Francisco (Nob Hill library & civic leadership)",
+        "SF Jazz & San Francisco Symphony Founders Circle + Presidio Trust Ecological Stewardship"
+      ],
+      "score_inputs": [
+        0.96,
+        0.95,
+        0.97,
+        0.94,
+        0.97,
+        0.94
+      ],
+      "v4000_score": 0.92836,
+      "nn_utility": 0.92043,
+      "hjb_safety": 0.93568,
+      "rank": 9
+    },
+    {
+      "id": "GLOB-09",
+      "city": "Paris (France)",
+      "neighborhood": "7e Arrondissement (Rue de l'Universit\u00e9 / Champ-de-Mars) & 16e Villa Montmorency",
+      "why_live_here": "IH\u00c9S / \u00c9cole Normale Sup\u00e9rieure mathematical heritage, Coll\u00e8ge de France open lectures, Louvre/Orsay walks & culinary craft.",
+      "churches": [
+        "Basilica of Sainte-Clotilde (7e Arr. \u2014 C\u00e9sar Franck organ heritage steps from Rue de l'Universit\u00e9)",
+        "\u00c9glise Saint-Sulpice / Saint-Thomas d'Aquin (6e/7e border \u2014 Delacroix chapels & Thomist roots)"
+      ],
+      "clubs_orgs": [
+        "Cercle de l'Union Interalli\u00e9e (Faubourg Saint-Honor\u00e9 \u2014 diplomatic gardens & athletic club)",
+        "Soci\u00e9t\u00e9 des Amis du Louvre & IH\u00c9S / Institut Montaigne Friends Circle"
+      ],
+      "score_inputs": [
+        0.95,
+        0.96,
+        0.97,
+        0.94,
+        0.95,
+        0.94
+      ],
+      "v4000_score": 0.92682,
+      "nn_utility": 0.91853,
+      "hjb_safety": 0.93618,
+      "rank": 10
+    }
+  ],
+  "five_outfits_canon": [
+    {
+      "id": "FIT-01",
+      "outfit_name": "1. Everyday Scholar & Deep-Work Uniform (Daily Campus, Coding & Seminar)",
+      "repeatability_rule": "High-frequency modular capsule: wear merino crewneck 4\u20135x before airing/gentle wash; raw/tailored dark trousers 4\u20136x; heavy combed cotton tee strictly 1 wear then wash; rotate 2\u20133 minimalist leather sneakers/suede loafers on cedar shoe trees (24h rest between wears).",
+      "pieces": [
+        "Tee: Uniqlo U Heavyweight Crewneck (Tier 0) -> Asket / Sunspel Sea Island Cotton (Apex)",
+        "Layer: Extra Fine Merino Crewneck / Quarter-Zip (Uniqlo -> John Smedley / Fedeli Cashmere)",
+        "Bottom: Navy/Charcoal Tailored Wool-Cotton Trouser or Selvedge Jean (Spier & Mackay / Rota / Pure Blue Japan)",
+        "Outerwear: Minimalist Technical Storm Parka or Unlined Wool Car Coat (Patagonia Torrentshell -> Arc'teryx Veilance / Loro Piana Storm System)",
+        "Footwear: White/Espresso Leather Court Trainer or Unlined Suede Loafer (Common Projects / Crown Northampton / Loro Piana / Alden Suede)"
+      ],
+      "optimal_counts": {
+        "#1 Daily Tee Shirt": "12 Primary (6 White, 4 Navy/Charcoal, 2 Black) + 5 Sealed Backup Reserve (17 total \u2014 1-wear hygiene rule across 10\u201312 day wash loop)",
+        "Zip / Pullover Hoodie": "3 Primary (2 Midweight Loopwheel Cotton like Merz b. Schwanen/Reigning Champ + 1 Merino/Cashmere Travel Hoodie) + 2 Backup (5 total)",
+        "Parkas & Rain Shells": "2 Primary (1 Structured Gore-Tex/Storm-System Field Parka + 1 Packable Insulated Alpine Hoody) + 1 Heavy Arctic Down Backup (3 total)",
+        "Everyday Shoes / Trainers & Loafers": "4\u20135 Primary Rotation Pairs on cedar trees (2 everyday sneakers/trainers, 2 loafers/derbies, 1 storm boot) + 2 Backup New-in-Box Pairs"
+      },
+      "score_inputs": [
+        0.99,
+        0.97,
+        0.98,
+        0.97,
+        0.96,
+        0.98
+      ],
+      "v4000_score": 0.93819,
+      "nn_utility": 0.92442,
+      "hjb_safety": 0.94889,
+      "rank": 1
+    },
+    {
+      "id": "FIT-05",
+      "outfit_name": "5. Red-Eye Flight, Alpine Rain & Weekend Slow-Travel Capsule",
+      "repeatability_rule": "Zero-wrinkle merino-cashmere travel layers double as cabin pajamas + daytime layer; 2\u20133x repeat over 5-day conferences inside Rimowa Cabin bag without checking luggage.",
+      "pieces": [
+        "Base: Derek Rose Basel Micro-Modal / Sunspel Sea Island Tee + CDLP Lyocell briefs",
+        "Mid: Navy Merino-Silk Zip Cardigan or Fine-Gauge Hoodie (Loro Piana / Fedeli / Hanro)",
+        "Bottom: High-twist drawstring tailored wool/technical trouser (Theory Neoteric / Lululemon Commission / Loro Piana)",
+        "Outerwear: Storm-System Waterproof Trench/Parka + Cashmere travel scarf + Black suede slip-on loafers"
+      ],
+      "optimal_counts": {
+        "Travel Trousers": "4 Primary + 2 Backup",
+        "Travel Scarves / Socks / Briefs": "14 Primary Underwear & 14 Over-Calf/Merino Socks + 7 Sealed Backup Pairs (prevents laundering rush on travel)",
+        "Rain/Storm Outerwear": "1 Waterproof Seam-Sealed Parka + 1 Travel Shearling/Down Liner Jacket + 1 Fox Umbrella"
+      },
+      "score_inputs": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.96,
+        0.97
+      ],
+      "v4000_score": 0.93487,
+      "nn_utility": 0.9213,
+      "hjb_safety": 0.94641,
+      "rank": 2
+    },
+    {
+      "id": "FIT-02",
+      "outfit_name": "2. Seminar, Faculty Meeting & Advisory Tailoring (Smart Ivy / NY Fed Uniform)",
+      "repeatability_rule": "Unstructured Neapolitan navy hopsack sport coat or charcoal suit repeats 2\u20133x weekly rotated on curved wooden 55mm hangers + steam brush; crisp OCBD/twill shirts strictly 1 wear; Goodyear-welted calfskin oxfords/loafers max 2x/week with cedar shoe trees.",
+      "pieces": [
+        "Jacket: Navy Hopsack Unstructured Blazer (Spier & Mackay -> Anderson & Sheppard / Rubinacci / Kiton)",
+        "Shirt: White/Sky-Blue 100s 2-Ply Twill or Heavy OCBD (Kamakura / Finamore / Turnbull & Asser)",
+        "Trousers: Mid-Grey Worsted Flannel or High-Twist Tropical Wool (Rota / Incotex)",
+        "Belt & Timepiece: Hand-stitched Bridle Leather + Leather-strap mechanical watch (Grand Seiko / JLC / Dufour)",
+        "Footwear: Dark Brown Suede Penny Loafer or Cap-Toe Oxford (Crockett & Jones / Edward Green / John Lobb St. James)"
+      ],
+      "optimal_counts": {
+        "Tailored Jackets / Suits": "4 Primary (2 Navy Hopsack Blazers, 1 Charcoal Suit, 1 Navy Flannel Suit) + 1 Reserve Black/Midnight Bespoke",
+        "Dress / OCBD Shirts": "10 Primary (6 White Twill/Poplin, 4 Light Blue/University Stripe OCBD) + 4 Backup Reserve",
+        "Dress Shoes (Goodyear Welted)": "3 Primary (Black Cap-Toe Oxford, Espresso Oxford/Derby, Snuff/Dark Brown Loafer) + 1 Backup Resoled Pair"
+      },
+      "score_inputs": [
+        0.96,
+        0.98,
+        0.97,
+        0.96,
+        0.98,
+        0.95
+      ],
+      "v4000_score": 0.93372,
+      "nn_utility": 0.92286,
+      "hjb_safety": 0.9399,
+      "rank": 3
+    },
+    {
+      "id": "FIT-03",
+      "outfit_name": "3. Kinetic Zone-2 Running, Strength, Boxing & Cleanroom-Rehab Kit",
+      "repeatability_rule": "100% single-wear sweat items (wash immediately after every session with unscented enzyme wash); keep 7 full sets so busy problem-set weeks never skip cardio/rehab.",
+      "pieces": [
+        "Top: Sweat-wicking technical singlet / Patagonia Capilene Cool / Tracksmith Merino mesh",
+        "Bottom: 5\u20137 inch lined split/training short (Lululemon Pace Breaker / Tracksmith / Reigning Champ)",
+        "Running Footwear: Daily cushioned Zone-2 trainer + Carbon/tempo trainer + flat weightlifting/boxing shoe",
+        "Recovery Socks: Darn Tough / Feetures Merino micro-crew + compression sleeves"
+      ],
+      "optimal_counts": {
+        "Athletic Tees / Tanks": "7 Primary + 3 Backup Reserve (10 total)",
+        "Athletic Shorts / Joggers": "6 Primary Shorts + 3 Joggers + 2 Backup (11 total)",
+        "Athletic Shoes": "3 Primary (Zone-2 Cushion, Tempo/Track, Flat Gym/Boxing Shoe) + 2 Fresh Unopened Daily-Trainer Backups (replace every 400 mi)"
+      },
+      "score_inputs": [
+        0.98,
+        0.94,
+        0.97,
+        0.99,
+        0.92,
+        0.98
+      ],
+      "v4000_score": 0.9327,
+      "nn_utility": 0.91614,
+      "hjb_safety": 0.94952,
+      "rank": 4
+    },
+    {
+      "id": "FIT-04",
+      "outfit_name": "4. Concert Hall, Salzburg / Carnegie / Nobel Banquet & Evening Gala",
+      "repeatability_rule": "Worn selectively 6\u201315 nights/yr -> single high-craft midnight navy/black Barathea tuxedo or dark worsted dinner suit lasts 20+ years in breathable garment bag; 3 pleated Marcella/poplin evening shirts + 1 pair patent/calf opera pumps or black wholecut oxfords.",
+      "pieces": [
+        "Dinner Suit: Midnight Navy Barathea Peak-Lapel Tuxedo (Huntsman / Anderson & Sheppard / Tom Ford)",
+        "Shirt & Tie: White Marcella bib front or Swiss voile dress shirt + silk butterfly bow tie",
+        "Overcoat: Camel/Midnight Cashmere Chester Overcoat (Loro Piana / Kiton / Drake's)",
+        "Footwear: Black Wholecut Oxford (John Lobb / Berluti / Crockett & Jones)"
+      ],
+      "optimal_counts": {
+        "Formal Dinner Suit": "1 Primary Midnight Barathea Tuxedo + 1 Dark Charcoal Formal Overcoat-Ready Business Suit Backup",
+        "Formal Shirts": "3 Primary + 1 Sealed White Reserve",
+        "Formal Shoes": "1 Dedicated Wholecut Black Oxford + 1 Black Cap-Toe Backup"
+      },
+      "score_inputs": [
+        0.92,
+        0.99,
+        0.98,
+        0.93,
+        0.99,
+        0.94
+      ],
+      "v4000_score": 0.92844,
+      "nn_utility": 0.92066,
+      "hjb_safety": 0.93632,
+      "rank": 5
+    }
+  ],
+  "wardrobe_quantity_matrix": [
+    {
+      "item": "#1 Daily Wear Tee Shirt (Asket / Uniqlo U / Sunspel)",
+      "repeat_rule": "STRICTLY 1 wear before cold wash; hang dry flat",
+      "primary_qty": "12 units (6 White, 4 Navy/Charcoal, 2 Black)",
+      "backup_qty": "5 sealed backup units",
+      "total": "17 units"
+    },
+    {
+      "item": "Hoodies & Heavy Loopwheel Pullovers (Merz b. Schwanen / Fedeli)",
+      "repeat_rule": "Repeat 3\u20134 wears over tee unless gym-sweated",
+      "primary_qty": "3 units (2 Heavy Cotton + 1 Cashmere-Merino)",
+      "backup_qty": "2 sealed backup units",
+      "total": "5 units"
+    },
+    {
+      "item": "Parkas, Storm Shells & Overcoats (Arc'teryx Veilance / Loro Piana)",
+      "repeat_rule": "Daily seasonal repeat all winter; brush/air overnight",
+      "primary_qty": "3 units (1 Gore-Tex Storm Parka, 1 Heavy Alpine Down, 1 Wool Overcoat)",
+      "backup_qty": "1 packable waterproof shell backup",
+      "total": "4 units"
+    },
+    {
+      "item": "Merino & Cashmere Crewnecks (Uniqlo / John Smedley / Fedeli)",
+      "repeat_rule": "Repeat 4\u20136 wears over clean tee; air on flat mesh 24h",
+      "primary_qty": "5 units (Navy, Charcoal, Camel, Forest, Black)",
+      "backup_qty": "2 backup units",
+      "total": "7 units"
+    },
+    {
+      "item": "Oxford & Dress Shirts (Kamakura / Spier / Finamore)",
+      "repeat_rule": "STRICTLY 1 wear per collar/cuff contact; light steam/press",
+      "primary_qty": "10 units (6 White, 4 Sky Blue/Stripe)",
+      "backup_qty": "4 backup units",
+      "total": "14 units"
+    },
+    {
+      "item": "Tailored Trousers, Chinos & Raw Selvedge (Rota / Incotex)",
+      "repeat_rule": "Repeat 4\u20136 wears hung on clamp trouser hangers; 24h rest",
+      "primary_qty": "6 pairs (2 Grey Wool, 2 Navy Chino/Wool, 2 Dark Indigo Selvedge)",
+      "backup_qty": "2 backup pairs",
+      "total": "8 pairs"
+    },
+    {
+      "item": "Shoes & Boots (Crown Northampton / C&J / Alden / Trainers)",
+      "repeat_rule": "NEVER wear leather shoes consecutive days \u2014 mandatory 24h cedar-tree rest",
+      "primary_qty": "8 pairs (2 Minimalist Trainers, 2 Suede/Penny Loafers, 2 Welted Oxfords/Boots, 2 Running Shoes)",
+      "backup_qty": "3 backup pairs (2 Running Trainers + 1 Everyday Sneaker)",
+      "total": "11 pairs"
+    },
+    {
+      "item": "Pajamas / Sleepwear Sets (Derek Rose / Hanro / Muji Gauze)",
+      "repeat_rule": "Rotate every 2\u20133 nights; delicate wash cool in mesh bag",
+      "primary_qty": "4 full sets (2 Modal/Silk Summer, 2 Brushed Cotton/Wool-Silk Winter)",
+      "backup_qty": "2 fresh sealed backup sets",
+      "total": "6 sets"
+    },
+    {
+      "item": "Base Underwear & Merino/Fil d'Ecosse Socks (Zimmerli / CDLP / Bresciani)",
+      "repeat_rule": "STRICTLY 1 wear",
+      "primary_qty": "14 pairs underwear + 14 pairs socks (mix OTC dress & merino cushion)",
+      "backup_qty": "7 sealed backup pairs each",
+      "total": "21 each"
+    }
+  ],
   "prior_archived_domains": [
     {
       "id": "PRIOR-01",
