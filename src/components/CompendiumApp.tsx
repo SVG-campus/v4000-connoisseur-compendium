@@ -3,7 +3,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import rawData from "@/data/compendium_data.json";
 
-type TabKey = "lifestyle" | "gaps" | "economics" | "schedules";
+type TabKey = "lifestyle" | "gaps" | "mundane" | "economics" | "schedules";
 
 interface CustomEntry {
   id: string;
@@ -103,6 +103,7 @@ export default function CompendiumApp() {
       meta: rawData.meta,
       customEntries,
       gapFillDomains: rawData.lifestyle_gap_fill_20,
+      mundaneLuxuryDomains: rawData.mundane_luxury_domains ?? [],
       priorDomainsCount: rawData.prior_archived_domains.length,
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
@@ -130,6 +131,13 @@ export default function CompendiumApp() {
     const q = search.trim().toLowerCase();
     if (!q) return rawData.lifestyle_gap_fill_20;
     return rawData.lifestyle_gap_fill_20.filter((g) => JSON.stringify(g).toLowerCase().includes(q));
+  }, [search]);
+
+  const filteredMundane = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    const list = rawData.mundane_luxury_domains ?? [];
+    if (!q) return list;
+    return list.filter((m) => JSON.stringify(m).toLowerCase().includes(q));
   }, [search]);
 
   const filteredTopics = useMemo(() => {
@@ -223,7 +231,8 @@ export default function CompendiumApp() {
             {(
               [
                 ["lifestyle", `Prior v*00 Archive (${rawData.prior_archived_domains.length} Canons)`],
-                ["gaps", "v4000 20 Gap-Fill Domains (Jets, Dining, Spas, Museums)"],
+                ["gaps", "20 Macro Luxury Gaps (Jets, Dining, Spas, Museums)"],
+                ["mundane", `24 Everyday Luxury Rituals (Toothpaste, Wipes, PJs...)`],
                 ["economics", "Top 100 Frontier Economics + 6-Stage Plan"],
                 ["schedules", "5-School Shortest SIEPR / Fed + BioE Schedules"],
               ] as [TabKey, string][]
@@ -250,7 +259,7 @@ export default function CompendiumApp() {
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            placeholder="Filter items, equations, professors, restaurants, cars..."
+            placeholder="Filter toothpaste, wipes, PJs, equations, professors, restaurants, cars..."
             style={{
               background: "var(--bg)",
               color: "var(--text)",
@@ -356,6 +365,11 @@ export default function CompendiumApp() {
                   {g.id}: {g.name.slice(0, 36)}
                 </option>
               ))}
+              {(rawData.mundane_luxury_domains ?? []).map((m) => (
+                <option key={m.id} value={m.name}>
+                  {m.id}: {m.name.slice(0, 36)}
+                </option>
+              ))}
             </select>
             <input
               type="text"
@@ -421,6 +435,45 @@ export default function CompendiumApp() {
                 </div>
                 <div style={{ fontSize: 12, color: "var(--text)" }}>
                   <strong style={{ color: "var(--accent)" }}>Apex Zenith:</strong> {g.tier_apex}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* TAB 2B: MUNDANE EVERYDAY LUXURY & TACTILE RITUALS (24 DOMAINS) */}
+      {tab === "mundane" && (
+        <div style={{ display: "grid", gap: 18 }}>
+          <div style={{ background: "#0e1726", border: "1px solid var(--gold)", borderRadius: 12, padding: 16 }}>
+            <div style={{ fontSize: 12, fontWeight: 800, color: "var(--gold)", textTransform: "uppercase" }}>
+              AxiomWeave v4000 Track D — Mundane Everyday Luxury &amp; Daily Tactile Rituals (24 Domains)
+            </div>
+            <p style={{ margin: "6px 0 0", fontSize: 14, color: "var(--muted)" }}>
+              High-frequency everyday touchpoints ranked on RunPod RTX 4090 by biomaterial purity, sensory lift, cost-per-use longevity, and HJB budget safety:
+              covering <strong style={{ color: "var(--text)" }}>luxury toothpaste (nano-hydroxyapatite), wet wipes &amp; washlets, pajamas (Grade 6A silk &amp; Sea Island cotton), towels, sheets, hand wash, pens, pantry staples, and more.</strong>
+            </p>
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(390px, 1fr))", gap: 14 }}>
+            {filteredMundane.map((m) => (
+              <div key={m.id} style={{ background: "var(--panel)", border: "1px solid var(--border)", borderRadius: 10, padding: 15 }}>
+                <div style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "var(--gold)", fontWeight: 700 }}>
+                  <span>#{m.rank} • {m.id} • {m.ritual}</span>
+                  <span>v4000: {m.v4000_priority.toFixed(4)}</span>
+                </div>
+                <h3 style={{ margin: "6px 0 8px", fontSize: 16 }}>{m.name}</h3>
+                <div style={{ fontSize: 12, color: "var(--muted)", marginBottom: 5 }}>
+                  <strong style={{ color: "var(--green)" }}>Tier 0 / Daily Practical:</strong> {m.tier0}
+                </div>
+                <div style={{ fontSize: 12, color: "var(--text)", marginBottom: 5 }}>
+                  <strong style={{ color: "var(--gold)" }}>Mid-Craft Atelier:</strong> {m.mid_craft}
+                </div>
+                <div style={{ fontSize: 12, color: "var(--text)", marginBottom: 7 }}>
+                  <strong style={{ color: "var(--accent)" }}>Apex Zenith:</strong> {m.tier_apex}
+                </div>
+                <div style={{ fontSize: 11.5, color: "var(--muted)", borderTop: "1px solid var(--border)", paddingTop: 6 }}>
+                  <strong>Science / Material Rationale:</strong> {m.formula_rationale}
                 </div>
               </div>
             ))}

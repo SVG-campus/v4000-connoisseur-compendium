@@ -50,7 +50,7 @@ export default function LoginPage() {
           v4000 Connoisseur Compendium
         </h1>
         <p style={{ margin: "0 0 18px", fontSize: "0.84rem", color: "var(--muted)" }}>
-          Private Archive: Prior v*00 Research, 20 Gap-Fill Domains, Top 100 Economics &amp; 5-School Schedules
+          Private Archive: Prior v*00 Research, 20 Macro &amp; 24 Everyday Luxury Domains, Top 100 Econ &amp; 5-School Schedules
         </p>
         <label style={{ display: "block", fontSize: "0.8rem", color: "var(--muted)", marginBottom: 4 }}>
           Username

@@ -3,29 +3,29 @@
     "system_tag": "AW-V4000-OMEGA-ZENITH-MASTER-SYNTHESIS",
     "generated_at_utc": "2026-12-06T02:20:00Z",
     "runpod_gpu_receipt": {
-      "pod_id": "yz46ud2qh0vk3h",
+      "pod_id": "0fbczi2nooujwa",
       "selected_gpu": "NVIDIA GeForce RTX 4090 (SECURE)",
       "gpu_hardware": "NVIDIA GeForce RTX 4090, 24564 MiB",
-      "wall_seconds": 67.13,
+      "wall_seconds": 56.5,
       "telemetry_before": {
         "user_id": "user_3EWMjUt6iSfei0yB5PYpugSYZnF",
         "email": "daboldflex@gmail.com",
-        "client_balance_usd": 5.667,
+        "client_balance_usd": 5.5829,
         "active_pods": 0,
         "zero_idle_verified": true
       },
       "telemetry_after": {
         "user_id": "user_3EWMjUt6iSfei0yB5PYpugSYZnF",
         "email": "daboldflex@gmail.com",
-        "client_balance_usd": 5.667,
+        "client_balance_usd": 5.5829,
         "active_pods": 0,
         "zero_idle_verified": true
       }
     },
     "training_metrics": {
       "epochs": 220,
-      "final_loss": 0.001804,
-      "deq_contraction_residual": 0.0083019,
+      "final_loss": 0.0018584,
+      "deq_contraction_residual": 0.0086625,
       "banach_scalar_fp": 0.695484504,
       "banach_scalar_iters": 27,
       "hjb_ruin_probability": 0.0,
@@ -54,10 +54,10 @@
         0.97,
         0.98
       ],
-      "v4000_utility": 0.90272,
-      "nn_utility": 0.88544,
-      "mdl_eff": 0.85801,
-      "hjb_safety": 0.96955,
+      "v4000_utility": 0.90493,
+      "nn_utility": 0.88821,
+      "mdl_eff": 0.8613,
+      "hjb_safety": 0.96952,
       "rank": 1
     },
     {
@@ -76,10 +76,10 @@
         0.99,
         0.96
       ],
-      "v4000_utility": 0.89835,
-      "nn_utility": 0.88211,
-      "mdl_eff": 0.85239,
-      "hjb_safety": 0.96753,
+      "v4000_utility": 0.90045,
+      "nn_utility": 0.88466,
+      "mdl_eff": 0.85566,
+      "hjb_safety": 0.96751,
       "rank": 2
     },
     {
@@ -98,10 +98,10 @@
         0.95,
         0.97
       ],
-      "v4000_utility": 0.89728,
-      "nn_utility": 0.8816,
-      "mdl_eff": 0.8557,
-      "hjb_safety": 0.96808,
+      "v4000_utility": 0.89942,
+      "nn_utility": 0.8843,
+      "mdl_eff": 0.85887,
+      "hjb_safety": 0.96806,
       "rank": 3
     },
     {
@@ -120,10 +120,10 @@
         0.94,
         0.95
       ],
-      "v4000_utility": 0.8905,
-      "nn_utility": 0.87804,
-      "mdl_eff": 0.85173,
-      "hjb_safety": 0.96632,
+      "v4000_utility": 0.89254,
+      "nn_utility": 0.88057,
+      "mdl_eff": 0.85481,
+      "hjb_safety": 0.96629,
       "rank": 4
     },
     {
@@ -142,10 +142,10 @@
         0.92,
         0.94
       ],
-      "v4000_utility": 0.88714,
-      "nn_utility": 0.8738,
-      "mdl_eff": 0.85216,
-      "hjb_safety": 0.96534,
+      "v4000_utility": 0.88917,
+      "nn_utility": 0.87641,
+      "mdl_eff": 0.85506,
+      "hjb_safety": 0.96531,
       "rank": 5
     },
     {
@@ -164,10 +164,10 @@
         0.93,
         0.95
       ],
-      "v4000_utility": 0.88335,
-      "nn_utility": 0.87204,
-      "mdl_eff": 0.85291,
-      "hjb_safety": 0.96536,
+      "v4000_utility": 0.8854,
+      "nn_utility": 0.87471,
+      "mdl_eff": 0.85576,
+      "hjb_safety": 0.96534,
       "rank": 6
     },
     {
@@ -186,10 +186,10 @@
         0.97,
         0.91
       ],
-      "v4000_utility": 0.88291,
-      "nn_utility": 0.86919,
-      "mdl_eff": 0.84887,
-      "hjb_safety": 0.96368,
+      "v4000_utility": 0.88486,
+      "nn_utility": 0.87169,
+      "mdl_eff": 0.85168,
+      "hjb_safety": 0.96364,
       "rank": 7
     },
     {
@@ -208,33 +208,11 @@
         0.9,
         0.96
       ],
-      "v4000_utility": 0.88169,
-      "nn_utility": 0.87219,
-      "mdl_eff": 0.85438,
-      "hjb_safety": 0.96573,
+      "v4000_utility": 0.88376,
+      "nn_utility": 0.87492,
+      "mdl_eff": 0.8572,
+      "hjb_safety": 0.96571,
       "rank": 8
-    },
-    {
-      "id": "ECON-015",
-      "title": "Gene-Editing Intellectual Property, Diagnostic Prize Curves & Orphan Disease Innovation",
-      "cluster": 3,
-      "key_equation": "$\\max_{\\tau_{\\text{patent}}} W_{\\text{consumer}}(\\tau) - D_{\\text{monopoly}}(\\tau) + \\Phi_{\\text{CRISPR}}(\\text{Follow-on})$",
-      "thought_leaders": "Williams, Scotchmer, Nordhaus, Sampat, Moser",
-      "stage_fit": "Stage 2\u20133 (SIEPR Williams / NYU Moser / Stanford BioE)",
-      "honest_empirical_note": "Links USPTO Patent Agent legal/technical positioning with Stanford BioE + Econ PhD.",
-      "scores": [
-        0.929,
-        0.9,
-        0.92,
-        0.92,
-        0.98,
-        0.9
-      ],
-      "v4000_utility": 0.88073,
-      "nn_utility": 0.86736,
-      "mdl_eff": 0.84659,
-      "hjb_safety": 0.96269,
-      "rank": 9
     },
     {
       "id": "ECON-009",
@@ -252,10 +230,32 @@
         0.91,
         0.92
       ],
-      "v4000_utility": 0.8807,
-      "nn_utility": 0.86765,
-      "mdl_eff": 0.85188,
-      "hjb_safety": 0.96385,
+      "v4000_utility": 0.88269,
+      "nn_utility": 0.87031,
+      "mdl_eff": 0.85455,
+      "hjb_safety": 0.96382,
+      "rank": 9
+    },
+    {
+      "id": "ECON-015",
+      "title": "Gene-Editing Intellectual Property, Diagnostic Prize Curves & Orphan Disease Innovation",
+      "cluster": 3,
+      "key_equation": "$\\max_{\\tau_{\\text{patent}}} W_{\\text{consumer}}(\\tau) - D_{\\text{monopoly}}(\\tau) + \\Phi_{\\text{CRISPR}}(\\text{Follow-on})$",
+      "thought_leaders": "Williams, Scotchmer, Nordhaus, Sampat, Moser",
+      "stage_fit": "Stage 2\u20133 (SIEPR Williams / NYU Moser / Stanford BioE)",
+      "honest_empirical_note": "Links USPTO Patent Agent legal/technical positioning with Stanford BioE + Econ PhD.",
+      "scores": [
+        0.929,
+        0.9,
+        0.92,
+        0.92,
+        0.98,
+        0.9
+      ],
+      "v4000_utility": 0.88262,
+      "nn_utility": 0.86976,
+      "mdl_eff": 0.84936,
+      "hjb_safety": 0.96265,
       "rank": 10
     },
     {
@@ -274,10 +274,10 @@
         0.9,
         0.93
       ],
-      "v4000_utility": 0.87676,
-      "nn_utility": 0.86709,
-      "mdl_eff": 0.85048,
-      "hjb_safety": 0.96346,
+      "v4000_utility": 0.87872,
+      "nn_utility": 0.86967,
+      "mdl_eff": 0.85316,
+      "hjb_safety": 0.96343,
       "rank": 11
     },
     {
@@ -296,10 +296,10 @@
         0.89,
         0.93
       ],
-      "v4000_utility": 0.87648,
-      "nn_utility": 0.86726,
-      "mdl_eff": 0.85181,
-      "hjb_safety": 0.96386,
+      "v4000_utility": 0.87847,
+      "nn_utility": 0.8699,
+      "mdl_eff": 0.85446,
+      "hjb_safety": 0.96383,
       "rank": 12
     },
     {
@@ -318,10 +318,10 @@
         0.89,
         0.91
       ],
-      "v4000_utility": 0.87479,
-      "nn_utility": 0.864,
-      "mdl_eff": 0.84857,
-      "hjb_safety": 0.96203,
+      "v4000_utility": 0.87669,
+      "nn_utility": 0.8665,
+      "mdl_eff": 0.85114,
+      "hjb_safety": 0.96201,
       "rank": 13
     },
     {
@@ -340,10 +340,10 @@
         0.96,
         0.9
       ],
-      "v4000_utility": 0.87412,
-      "nn_utility": 0.86332,
-      "mdl_eff": 0.84586,
-      "hjb_safety": 0.96157,
+      "v4000_utility": 0.87598,
+      "nn_utility": 0.86571,
+      "mdl_eff": 0.8485,
+      "hjb_safety": 0.96153,
       "rank": 14
     },
     {
@@ -362,10 +362,10 @@
         0.91,
         0.91
       ],
-      "v4000_utility": 0.87404,
-      "nn_utility": 0.86241,
-      "mdl_eff": 0.84593,
-      "hjb_safety": 0.961,
+      "v4000_utility": 0.87589,
+      "nn_utility": 0.86483,
+      "mdl_eff": 0.84851,
+      "hjb_safety": 0.96097,
       "rank": 15
     },
     {
@@ -384,10 +384,10 @@
         0.88,
         0.92
       ],
-      "v4000_utility": 0.87288,
-      "nn_utility": 0.86542,
-      "mdl_eff": 0.8485,
-      "hjb_safety": 0.96246,
+      "v4000_utility": 0.87477,
+      "nn_utility": 0.86789,
+      "mdl_eff": 0.85112,
+      "hjb_safety": 0.96243,
       "rank": 16
     },
     {
@@ -406,10 +406,10 @@
         0.95,
         0.8986
       ],
-      "v4000_utility": 0.87164,
-      "nn_utility": 0.86177,
-      "mdl_eff": 0.84299,
-      "hjb_safety": 0.96026,
+      "v4000_utility": 0.87342,
+      "nn_utility": 0.86403,
+      "mdl_eff": 0.8456,
+      "hjb_safety": 0.96023,
       "rank": 17
     },
     {
@@ -428,10 +428,10 @@
         0.97,
         0.89
       ],
-      "v4000_utility": 0.87151,
-      "nn_utility": 0.86066,
-      "mdl_eff": 0.84331,
-      "hjb_safety": 0.96024,
+      "v4000_utility": 0.8733,
+      "nn_utility": 0.86295,
+      "mdl_eff": 0.8459,
+      "hjb_safety": 0.9602,
       "rank": 18
     },
     {
@@ -450,10 +450,10 @@
         0.95,
         0.8972
       ],
-      "v4000_utility": 0.87109,
-      "nn_utility": 0.86134,
-      "mdl_eff": 0.84266,
-      "hjb_safety": 0.96007,
+      "v4000_utility": 0.87286,
+      "nn_utility": 0.86358,
+      "mdl_eff": 0.84526,
+      "hjb_safety": 0.96003,
       "rank": 19
     },
     {
@@ -472,10 +472,10 @@
         0.95,
         0.8958
       ],
-      "v4000_utility": 0.87055,
-      "nn_utility": 0.8609,
-      "mdl_eff": 0.84233,
-      "hjb_safety": 0.95987,
+      "v4000_utility": 0.87231,
+      "nn_utility": 0.86313,
+      "mdl_eff": 0.84492,
+      "hjb_safety": 0.95984,
       "rank": 20
     },
     {
@@ -494,10 +494,10 @@
         0.95,
         0.8944
       ],
-      "v4000_utility": 0.87,
-      "nn_utility": 0.86047,
-      "mdl_eff": 0.842,
-      "hjb_safety": 0.95968,
+      "v4000_utility": 0.87175,
+      "nn_utility": 0.86268,
+      "mdl_eff": 0.84458,
+      "hjb_safety": 0.95964,
       "rank": 21
     },
     {
@@ -516,10 +516,10 @@
         0.95,
         0.893
       ],
-      "v4000_utility": 0.86946,
-      "nn_utility": 0.86003,
-      "mdl_eff": 0.84167,
-      "hjb_safety": 0.95948,
+      "v4000_utility": 0.8712,
+      "nn_utility": 0.86223,
+      "mdl_eff": 0.84424,
+      "hjb_safety": 0.95944,
       "rank": 22
     },
     {
@@ -538,33 +538,11 @@
         0.9,
         0.91
       ],
-      "v4000_utility": 0.86933,
-      "nn_utility": 0.86145,
-      "mdl_eff": 0.84723,
-      "hjb_safety": 0.9613,
+      "v4000_utility": 0.87119,
+      "nn_utility": 0.86391,
+      "mdl_eff": 0.84976,
+      "hjb_safety": 0.96127,
       "rank": 23
-    },
-    {
-      "id": "ECON-031",
-      "title": "Matrix Completion & Low-Rank Tensor Econometrics for Firm-Worker-Product Matching",
-      "cluster": 0,
-      "key_equation": "$\\max_{\\theta \\in \\Theta} \\mathcal{U}_{\\text{social}}(\\theta) - \\lambda K(\\theta)\\ln(1+K(\\theta)) - L_{\\text{HJB}}(\\text{Ruin})$",
-      "thought_leaders": "Athey, Bayati, Moon, Weidner",
-      "stage_fit": "Predoc / PhD / Junior Faculty Portfolio Pool",
-      "honest_empirical_note": "Structured candidate in Cluster 1: Foundations: AI-Era Econometrics & Causal Inference.",
-      "scores": [
-        0.8916,
-        0.9066,
-        0.9116,
-        0.8816,
-        0.95,
-        0.8916
-      ],
-      "v4000_utility": 0.86891,
-      "nn_utility": 0.85959,
-      "mdl_eff": 0.84134,
-      "hjb_safety": 0.95928,
-      "rank": 24
     },
     {
       "id": "ECON-014",
@@ -582,10 +560,32 @@
         0.88,
         0.9
       ],
-      "v4000_utility": 0.86884,
-      "nn_utility": 0.86045,
-      "mdl_eff": 0.84806,
-      "hjb_safety": 0.96119,
+      "v4000_utility": 0.8707,
+      "nn_utility": 0.86295,
+      "mdl_eff": 0.85051,
+      "hjb_safety": 0.96116,
+      "rank": 24
+    },
+    {
+      "id": "ECON-031",
+      "title": "Matrix Completion & Low-Rank Tensor Econometrics for Firm-Worker-Product Matching",
+      "cluster": 0,
+      "key_equation": "$\\max_{\\theta \\in \\Theta} \\mathcal{U}_{\\text{social}}(\\theta) - \\lambda K(\\theta)\\ln(1+K(\\theta)) - L_{\\text{HJB}}(\\text{Ruin})$",
+      "thought_leaders": "Athey, Bayati, Moon, Weidner",
+      "stage_fit": "Predoc / PhD / Junior Faculty Portfolio Pool",
+      "honest_empirical_note": "Structured candidate in Cluster 1: Foundations: AI-Era Econometrics & Causal Inference.",
+      "scores": [
+        0.8916,
+        0.9066,
+        0.9116,
+        0.8816,
+        0.95,
+        0.8916
+      ],
+      "v4000_utility": 0.87064,
+      "nn_utility": 0.86178,
+      "mdl_eff": 0.8439,
+      "hjb_safety": 0.95925,
       "rank": 25
     },
     {
@@ -604,33 +604,11 @@
         0.87,
         0.9
       ],
-      "v4000_utility": 0.86815,
-      "nn_utility": 0.85746,
-      "mdl_eff": 0.84806,
-      "hjb_safety": 0.96034,
+      "v4000_utility": 0.87001,
+      "nn_utility": 0.86002,
+      "mdl_eff": 0.85041,
+      "hjb_safety": 0.9603,
       "rank": 26
-    },
-    {
-      "id": "ECON-033",
-      "title": "De-Biasing Generated Regressors From Multi-Modal Foundation Models in Economic History",
-      "cluster": 0,
-      "key_equation": "$\\max_{\\theta \\in \\Theta} \\mathcal{U}_{\\text{social}}(\\theta) - \\lambda K(\\theta)\\ln(1+K(\\theta)) - L_{\\text{HJB}}(\\text{Ruin})$",
-      "thought_leaders": "Dell, Rambachan, Donaldson, Fouka",
-      "stage_fit": "Predoc / PhD / Junior Faculty Portfolio Pool",
-      "honest_empirical_note": "Structured candidate in Cluster 1: Foundations: AI-Era Econometrics & Causal Inference.",
-      "scores": [
-        0.8888,
-        0.9038,
-        0.9088,
-        0.8788,
-        0.95,
-        0.8888
-      ],
-      "v4000_utility": 0.86782,
-      "nn_utility": 0.85872,
-      "mdl_eff": 0.84068,
-      "hjb_safety": 0.95888,
-      "rank": 27
     },
     {
       "id": "ECON-018",
@@ -648,10 +626,32 @@
         0.88,
         0.92
       ],
-      "v4000_utility": 0.86777,
-      "nn_utility": 0.86003,
-      "mdl_eff": 0.8456,
-      "hjb_safety": 0.9604,
+      "v4000_utility": 0.86959,
+      "nn_utility": 0.86244,
+      "mdl_eff": 0.84809,
+      "hjb_safety": 0.96037,
+      "rank": 27
+    },
+    {
+      "id": "ECON-033",
+      "title": "De-Biasing Generated Regressors From Multi-Modal Foundation Models in Economic History",
+      "cluster": 0,
+      "key_equation": "$\\max_{\\theta \\in \\Theta} \\mathcal{U}_{\\text{social}}(\\theta) - \\lambda K(\\theta)\\ln(1+K(\\theta)) - L_{\\text{HJB}}(\\text{Ruin})$",
+      "thought_leaders": "Dell, Rambachan, Donaldson, Fouka",
+      "stage_fit": "Predoc / PhD / Junior Faculty Portfolio Pool",
+      "honest_empirical_note": "Structured candidate in Cluster 1: Foundations: AI-Era Econometrics & Causal Inference.",
+      "scores": [
+        0.8888,
+        0.9038,
+        0.9088,
+        0.8788,
+        0.95,
+        0.8888
+      ],
+      "v4000_utility": 0.86953,
+      "nn_utility": 0.86087,
+      "mdl_eff": 0.84321,
+      "hjb_safety": 0.95885,
       "rank": 28
     },
     {
@@ -670,10 +670,10 @@
         0.95,
         0.8874
       ],
-      "v4000_utility": 0.86727,
-      "nn_utility": 0.85828,
-      "mdl_eff": 0.84035,
-      "hjb_safety": 0.95868,
+      "v4000_utility": 0.86897,
+      "nn_utility": 0.86042,
+      "mdl_eff": 0.84287,
+      "hjb_safety": 0.95865,
       "rank": 29
     },
     {
@@ -692,10 +692,10 @@
         0.95,
         0.886
       ],
-      "v4000_utility": 0.86672,
-      "nn_utility": 0.85784,
-      "mdl_eff": 0.84002,
-      "hjb_safety": 0.95848,
+      "v4000_utility": 0.86841,
+      "nn_utility": 0.85997,
+      "mdl_eff": 0.84253,
+      "hjb_safety": 0.95845,
       "rank": 30
     },
     {
@@ -714,10 +714,10 @@
         0.95,
         0.8846
       ],
-      "v4000_utility": 0.86617,
-      "nn_utility": 0.8574,
-      "mdl_eff": 0.83969,
-      "hjb_safety": 0.95828,
+      "v4000_utility": 0.86786,
+      "nn_utility": 0.85951,
+      "mdl_eff": 0.84218,
+      "hjb_safety": 0.95824,
       "rank": 31
     },
     {
@@ -736,10 +736,10 @@
         0.95,
         0.8832
       ],
-      "v4000_utility": 0.86563,
-      "nn_utility": 0.85695,
-      "mdl_eff": 0.83935,
-      "hjb_safety": 0.95808,
+      "v4000_utility": 0.8673,
+      "nn_utility": 0.85906,
+      "mdl_eff": 0.84184,
+      "hjb_safety": 0.95804,
       "rank": 32
     },
     {
@@ -758,33 +758,11 @@
         0.9,
         0.88
       ],
-      "v4000_utility": 0.86541,
-      "nn_utility": 0.85469,
-      "mdl_eff": 0.84467,
-      "hjb_safety": 0.95881,
+      "v4000_utility": 0.86719,
+      "nn_utility": 0.85709,
+      "mdl_eff": 0.84697,
+      "hjb_safety": 0.95877,
       "rank": 33
-    },
-    {
-      "id": "ECON-038",
-      "title": "Margin Procyclicality & Fire-Sale Spirals in Cleared Repo and Treasury Basis Trades",
-      "cluster": 1,
-      "key_equation": "$\\max_{\\theta \\in \\Theta} \\mathcal{U}_{\\text{social}}(\\theta) - \\lambda K(\\theta)\\ln(1+K(\\theta)) - L_{\\text{HJB}}(\\text{Ruin})$",
-      "thought_leaders": "Adrian, Shin, Boyarchenko, Duffie",
-      "stage_fit": "Predoc / PhD / Junior Faculty Portfolio Pool",
-      "honest_empirical_note": "Structured candidate in Cluster 2: Macro-Finance, NBFI Contagion & Crisis Early Warning.",
-      "scores": [
-        0.8818,
-        0.8968,
-        0.9018,
-        0.8718,
-        0.95,
-        0.8818
-      ],
-      "v4000_utility": 0.86508,
-      "nn_utility": 0.85651,
-      "mdl_eff": 0.83902,
-      "hjb_safety": 0.95788,
-      "rank": 34
     },
     {
       "id": "ECON-021",
@@ -802,10 +780,32 @@
         0.88,
         0.89
       ],
-      "v4000_utility": 0.86506,
-      "nn_utility": 0.85552,
-      "mdl_eff": 0.84738,
-      "hjb_safety": 0.95981,
+      "v4000_utility": 0.86689,
+      "nn_utility": 0.85804,
+      "mdl_eff": 0.84968,
+      "hjb_safety": 0.95977,
+      "rank": 34
+    },
+    {
+      "id": "ECON-038",
+      "title": "Margin Procyclicality & Fire-Sale Spirals in Cleared Repo and Treasury Basis Trades",
+      "cluster": 1,
+      "key_equation": "$\\max_{\\theta \\in \\Theta} \\mathcal{U}_{\\text{social}}(\\theta) - \\lambda K(\\theta)\\ln(1+K(\\theta)) - L_{\\text{HJB}}(\\text{Ruin})$",
+      "thought_leaders": "Adrian, Shin, Boyarchenko, Duffie",
+      "stage_fit": "Predoc / PhD / Junior Faculty Portfolio Pool",
+      "honest_empirical_note": "Structured candidate in Cluster 2: Macro-Finance, NBFI Contagion & Crisis Early Warning.",
+      "scores": [
+        0.8818,
+        0.8968,
+        0.9018,
+        0.8718,
+        0.95,
+        0.8818
+      ],
+      "v4000_utility": 0.86674,
+      "nn_utility": 0.8586,
+      "mdl_eff": 0.8415,
+      "hjb_safety": 0.95784,
       "rank": 35
     },
     {
@@ -824,10 +824,10 @@
         0.95,
         0.879
       ],
-      "v4000_utility": 0.86398,
-      "nn_utility": 0.85563,
-      "mdl_eff": 0.83836,
-      "hjb_safety": 0.95747,
+      "v4000_utility": 0.86562,
+      "nn_utility": 0.85768,
+      "mdl_eff": 0.84081,
+      "hjb_safety": 0.95743,
       "rank": 36
     },
     {
@@ -846,10 +846,10 @@
         0.95,
         0.8776
       ],
-      "v4000_utility": 0.86343,
-      "nn_utility": 0.85518,
-      "mdl_eff": 0.83802,
-      "hjb_safety": 0.95726,
+      "v4000_utility": 0.86506,
+      "nn_utility": 0.85723,
+      "mdl_eff": 0.84046,
+      "hjb_safety": 0.95723,
       "rank": 37
     },
     {
@@ -868,10 +868,10 @@
         0.95,
         0.8762
       ],
-      "v4000_utility": 0.86288,
-      "nn_utility": 0.85474,
-      "mdl_eff": 0.83769,
-      "hjb_safety": 0.95706,
+      "v4000_utility": 0.8645,
+      "nn_utility": 0.85677,
+      "mdl_eff": 0.84012,
+      "hjb_safety": 0.95702,
       "rank": 38
     },
     {
@@ -890,10 +890,10 @@
         0.95,
         0.8748
       ],
-      "v4000_utility": 0.86233,
-      "nn_utility": 0.85429,
-      "mdl_eff": 0.83736,
-      "hjb_safety": 0.95685,
+      "v4000_utility": 0.86394,
+      "nn_utility": 0.85631,
+      "mdl_eff": 0.83977,
+      "hjb_safety": 0.95681,
       "rank": 39
     },
     {
@@ -912,10 +912,10 @@
         0.89,
         0.89
       ],
-      "v4000_utility": 0.86202,
-      "nn_utility": 0.8543,
-      "mdl_eff": 0.84189,
-      "hjb_safety": 0.95799,
+      "v4000_utility": 0.86373,
+      "nn_utility": 0.85656,
+      "mdl_eff": 0.84422,
+      "hjb_safety": 0.95796,
       "rank": 40
     },
     {
@@ -934,10 +934,10 @@
         0.95,
         0.8734
       ],
-      "v4000_utility": 0.86177,
-      "nn_utility": 0.85385,
-      "mdl_eff": 0.83702,
-      "hjb_safety": 0.95664,
+      "v4000_utility": 0.86338,
+      "nn_utility": 0.85585,
+      "mdl_eff": 0.83943,
+      "hjb_safety": 0.9566,
       "rank": 41
     },
     {
@@ -956,10 +956,10 @@
         0.95,
         0.872
       ],
-      "v4000_utility": 0.86122,
-      "nn_utility": 0.8534,
-      "mdl_eff": 0.83669,
-      "hjb_safety": 0.95644,
+      "v4000_utility": 0.86281,
+      "nn_utility": 0.85539,
+      "mdl_eff": 0.83908,
+      "hjb_safety": 0.9564,
       "rank": 42
     },
     {
@@ -978,10 +978,10 @@
         0.95,
         0.8706
       ],
-      "v4000_utility": 0.86067,
-      "nn_utility": 0.85295,
-      "mdl_eff": 0.83636,
-      "hjb_safety": 0.95623,
+      "v4000_utility": 0.86225,
+      "nn_utility": 0.85492,
+      "mdl_eff": 0.83874,
+      "hjb_safety": 0.95619,
       "rank": 43
     },
     {
@@ -1000,10 +1000,10 @@
         0.87,
         0.89
       ],
-      "v4000_utility": 0.86033,
-      "nn_utility": 0.85328,
-      "mdl_eff": 0.84434,
-      "hjb_safety": 0.95842,
+      "v4000_utility": 0.86208,
+      "nn_utility": 0.85566,
+      "mdl_eff": 0.8466,
+      "hjb_safety": 0.95839,
       "rank": 44
     },
     {
@@ -1022,10 +1022,10 @@
         0.95,
         0.8692
       ],
-      "v4000_utility": 0.86012,
-      "nn_utility": 0.85251,
-      "mdl_eff": 0.83602,
-      "hjb_safety": 0.95602,
+      "v4000_utility": 0.86169,
+      "nn_utility": 0.85446,
+      "mdl_eff": 0.83839,
+      "hjb_safety": 0.95598,
       "rank": 45
     },
     {
@@ -1044,10 +1044,10 @@
         0.95,
         0.8678
       ],
-      "v4000_utility": 0.85957,
-      "nn_utility": 0.85206,
-      "mdl_eff": 0.83569,
-      "hjb_safety": 0.95581,
+      "v4000_utility": 0.86112,
+      "nn_utility": 0.854,
+      "mdl_eff": 0.83804,
+      "hjb_safety": 0.95577,
       "rank": 46
     },
     {
@@ -1066,10 +1066,10 @@
         0.95,
         0.8664
       ],
-      "v4000_utility": 0.85901,
-      "nn_utility": 0.85161,
-      "mdl_eff": 0.83535,
-      "hjb_safety": 0.9556,
+      "v4000_utility": 0.86056,
+      "nn_utility": 0.85353,
+      "mdl_eff": 0.83769,
+      "hjb_safety": 0.95555,
       "rank": 47
     },
     {
@@ -1088,10 +1088,10 @@
         0.95,
         0.865
       ],
-      "v4000_utility": 0.85846,
-      "nn_utility": 0.85116,
-      "mdl_eff": 0.83501,
-      "hjb_safety": 0.95538,
+      "v4000_utility": 0.86,
+      "nn_utility": 0.85307,
+      "mdl_eff": 0.83735,
+      "hjb_safety": 0.95534,
       "rank": 48
     },
     {
@@ -1110,10 +1110,10 @@
         0.86,
         0.8902
       ],
-      "v4000_utility": 0.858,
-      "nn_utility": 0.85207,
-      "mdl_eff": 0.84069,
-      "hjb_safety": 0.95689,
+      "v4000_utility": 0.85965,
+      "nn_utility": 0.85426,
+      "mdl_eff": 0.84294,
+      "hjb_safety": 0.95686,
       "rank": 49
     },
     {
@@ -1132,10 +1132,10 @@
         0.95,
         0.8636
       ],
-      "v4000_utility": 0.8579,
-      "nn_utility": 0.85071,
-      "mdl_eff": 0.83468,
-      "hjb_safety": 0.95517,
+      "v4000_utility": 0.85943,
+      "nn_utility": 0.85261,
+      "mdl_eff": 0.837,
+      "hjb_safety": 0.95513,
       "rank": 50
     },
     {
@@ -1154,10 +1154,10 @@
         0.95,
         0.8622
       ],
-      "v4000_utility": 0.85735,
-      "nn_utility": 0.85026,
-      "mdl_eff": 0.83434,
-      "hjb_safety": 0.95496,
+      "v4000_utility": 0.85887,
+      "nn_utility": 0.85214,
+      "mdl_eff": 0.83665,
+      "hjb_safety": 0.95492,
       "rank": 51
     },
     {
@@ -1176,10 +1176,10 @@
         0.86,
         0.8804
       ],
-      "v4000_utility": 0.85411,
-      "nn_utility": 0.8489,
-      "mdl_eff": 0.83837,
-      "hjb_safety": 0.95542,
+      "v4000_utility": 0.8557,
+      "nn_utility": 0.85098,
+      "mdl_eff": 0.84054,
+      "hjb_safety": 0.95539,
       "rank": 52
     },
     {
@@ -1198,10 +1198,10 @@
         0.95,
         0.8468
       ],
-      "v4000_utility": 0.85123,
-      "nn_utility": 0.84526,
-      "mdl_eff": 0.83063,
-      "hjb_safety": 0.95256,
+      "v4000_utility": 0.85263,
+      "nn_utility": 0.84697,
+      "mdl_eff": 0.8328,
+      "hjb_safety": 0.95251,
       "rank": 53
     },
     {
@@ -1220,10 +1220,10 @@
         0.95,
         0.8454
       ],
-      "v4000_utility": 0.85067,
-      "nn_utility": 0.84481,
-      "mdl_eff": 0.83029,
-      "hjb_safety": 0.95234,
+      "v4000_utility": 0.85206,
+      "nn_utility": 0.8465,
+      "mdl_eff": 0.83245,
+      "hjb_safety": 0.95229,
       "rank": 54
     },
     {
@@ -1242,10 +1242,10 @@
         0.95,
         0.844
       ],
-      "v4000_utility": 0.85011,
-      "nn_utility": 0.84435,
-      "mdl_eff": 0.82995,
-      "hjb_safety": 0.95211,
+      "v4000_utility": 0.85149,
+      "nn_utility": 0.84603,
+      "mdl_eff": 0.8321,
+      "hjb_safety": 0.95207,
       "rank": 55
     },
     {
@@ -1264,10 +1264,10 @@
         0.95,
         0.8426
       ],
-      "v4000_utility": 0.84955,
-      "nn_utility": 0.84389,
-      "mdl_eff": 0.82961,
-      "hjb_safety": 0.95189,
+      "v4000_utility": 0.85092,
+      "nn_utility": 0.84555,
+      "mdl_eff": 0.83174,
+      "hjb_safety": 0.95184,
       "rank": 56
     },
     {
@@ -1286,10 +1286,10 @@
         0.95,
         0.8412
       ],
-      "v4000_utility": 0.84899,
-      "nn_utility": 0.84343,
-      "mdl_eff": 0.82927,
-      "hjb_safety": 0.95166,
+      "v4000_utility": 0.85035,
+      "nn_utility": 0.84508,
+      "mdl_eff": 0.83139,
+      "hjb_safety": 0.95162,
       "rank": 57
     },
     {
@@ -1308,10 +1308,10 @@
         0.86,
         0.8608
       ],
-      "v4000_utility": 0.8463,
-      "nn_utility": 0.84247,
-      "mdl_eff": 0.83369,
-      "hjb_safety": 0.95237,
+      "v4000_utility": 0.84773,
+      "nn_utility": 0.84433,
+      "mdl_eff": 0.83568,
+      "hjb_safety": 0.95234,
       "rank": 58
     },
     {
@@ -1330,10 +1330,10 @@
         0.86,
         0.8594
       ],
-      "v4000_utility": 0.84574,
-      "nn_utility": 0.84201,
-      "mdl_eff": 0.83335,
-      "hjb_safety": 0.95215,
+      "v4000_utility": 0.84716,
+      "nn_utility": 0.84385,
+      "mdl_eff": 0.83533,
+      "hjb_safety": 0.95212,
       "rank": 59
     },
     {
@@ -1352,10 +1352,10 @@
         0.86,
         0.858
       ],
-      "v4000_utility": 0.84517,
-      "nn_utility": 0.84154,
-      "mdl_eff": 0.83301,
-      "hjb_safety": 0.95193,
+      "v4000_utility": 0.84658,
+      "nn_utility": 0.84337,
+      "mdl_eff": 0.83498,
+      "hjb_safety": 0.95189,
       "rank": 60
     },
     {
@@ -1374,10 +1374,10 @@
         0.86,
         0.8566
       ],
-      "v4000_utility": 0.84461,
-      "nn_utility": 0.84108,
-      "mdl_eff": 0.83268,
-      "hjb_safety": 0.9517,
+      "v4000_utility": 0.84601,
+      "nn_utility": 0.84289,
+      "mdl_eff": 0.83464,
+      "hjb_safety": 0.95167,
       "rank": 61
     },
     {
@@ -1396,10 +1396,10 @@
         0.86,
         0.8552
       ],
-      "v4000_utility": 0.84405,
-      "nn_utility": 0.84061,
-      "mdl_eff": 0.83234,
-      "hjb_safety": 0.95148,
+      "v4000_utility": 0.84544,
+      "nn_utility": 0.84241,
+      "mdl_eff": 0.83428,
+      "hjb_safety": 0.95144,
       "rank": 62
     },
     {
@@ -1418,10 +1418,10 @@
         0.86,
         0.8538
       ],
-      "v4000_utility": 0.84349,
-      "nn_utility": 0.84015,
-      "mdl_eff": 0.832,
-      "hjb_safety": 0.95125,
+      "v4000_utility": 0.84486,
+      "nn_utility": 0.84193,
+      "mdl_eff": 0.83393,
+      "hjb_safety": 0.95121,
       "rank": 63
     },
     {
@@ -1440,10 +1440,10 @@
         0.86,
         0.8524
       ],
-      "v4000_utility": 0.84292,
-      "nn_utility": 0.83968,
-      "mdl_eff": 0.83166,
-      "hjb_safety": 0.95102,
+      "v4000_utility": 0.84429,
+      "nn_utility": 0.84145,
+      "mdl_eff": 0.83358,
+      "hjb_safety": 0.95098,
       "rank": 64
     },
     {
@@ -1462,10 +1462,10 @@
         0.86,
         0.851
       ],
-      "v4000_utility": 0.84236,
-      "nn_utility": 0.83921,
-      "mdl_eff": 0.83132,
-      "hjb_safety": 0.95079,
+      "v4000_utility": 0.84371,
+      "nn_utility": 0.84096,
+      "mdl_eff": 0.83323,
+      "hjb_safety": 0.95076,
       "rank": 65
     },
     {
@@ -1484,10 +1484,10 @@
         0.86,
         0.8496
       ],
-      "v4000_utility": 0.8418,
-      "nn_utility": 0.83874,
-      "mdl_eff": 0.83099,
-      "hjb_safety": 0.95056,
+      "v4000_utility": 0.84314,
+      "nn_utility": 0.84048,
+      "mdl_eff": 0.83288,
+      "hjb_safety": 0.95053,
       "rank": 66
     },
     {
@@ -1506,10 +1506,10 @@
         0.86,
         0.8482
       ],
-      "v4000_utility": 0.84123,
-      "nn_utility": 0.83828,
-      "mdl_eff": 0.83065,
-      "hjb_safety": 0.95033,
+      "v4000_utility": 0.84256,
+      "nn_utility": 0.83999,
+      "mdl_eff": 0.83253,
+      "hjb_safety": 0.9503,
       "rank": 67
     },
     {
@@ -1528,10 +1528,10 @@
         0.95,
         0.8188
       ],
-      "v4000_utility": 0.83999,
-      "nn_utility": 0.83601,
-      "mdl_eff": 0.82379,
-      "hjb_safety": 0.94796,
+      "v4000_utility": 0.84116,
+      "nn_utility": 0.83739,
+      "mdl_eff": 0.82571,
+      "hjb_safety": 0.94791,
       "rank": 68
     },
     {
@@ -1550,10 +1550,10 @@
         0.95,
         0.816
       ],
-      "v4000_utility": 0.83886,
-      "nn_utility": 0.83507,
-      "mdl_eff": 0.8231,
-      "hjb_safety": 0.94748,
+      "v4000_utility": 0.84001,
+      "nn_utility": 0.83642,
+      "mdl_eff": 0.82499,
+      "hjb_safety": 0.94743,
       "rank": 69
     },
     {
@@ -1572,10 +1572,10 @@
         0.95,
         0.8146
       ],
-      "v4000_utility": 0.8383,
-      "nn_utility": 0.8346,
-      "mdl_eff": 0.82276,
-      "hjb_safety": 0.94724,
+      "v4000_utility": 0.83943,
+      "nn_utility": 0.83593,
+      "mdl_eff": 0.82463,
+      "hjb_safety": 0.94719,
       "rank": 70
     },
     {
@@ -1594,10 +1594,10 @@
         0.86,
         0.8398
       ],
-      "v4000_utility": 0.83785,
-      "nn_utility": 0.83546,
-      "mdl_eff": 0.82861,
-      "hjb_safety": 0.94894,
+      "v4000_utility": 0.83911,
+      "nn_utility": 0.83707,
+      "mdl_eff": 0.83041,
+      "hjb_safety": 0.9489,
       "rank": 71
     },
     {
@@ -1616,10 +1616,10 @@
         0.95,
         0.8132
       ],
-      "v4000_utility": 0.83773,
-      "nn_utility": 0.83414,
-      "mdl_eff": 0.82241,
-      "hjb_safety": 0.947,
+      "v4000_utility": 0.83885,
+      "nn_utility": 0.83544,
+      "mdl_eff": 0.82427,
+      "hjb_safety": 0.94695,
       "rank": 72
     },
     {
@@ -1638,10 +1638,10 @@
         0.86,
         0.8384
       ],
-      "v4000_utility": 0.83728,
-      "nn_utility": 0.83499,
-      "mdl_eff": 0.82826,
-      "hjb_safety": 0.9487,
+      "v4000_utility": 0.83853,
+      "nn_utility": 0.83659,
+      "mdl_eff": 0.83006,
+      "hjb_safety": 0.94866,
       "rank": 73
     },
     {
@@ -1660,10 +1660,10 @@
         0.95,
         0.8118
       ],
-      "v4000_utility": 0.83716,
-      "nn_utility": 0.83367,
-      "mdl_eff": 0.82206,
-      "hjb_safety": 0.94676,
+      "v4000_utility": 0.83827,
+      "nn_utility": 0.83496,
+      "mdl_eff": 0.82392,
+      "hjb_safety": 0.94671,
       "rank": 74
     },
     {
@@ -1682,10 +1682,10 @@
         0.86,
         0.837
       ],
-      "v4000_utility": 0.83671,
-      "nn_utility": 0.83451,
-      "mdl_eff": 0.82792,
-      "hjb_safety": 0.94847,
+      "v4000_utility": 0.83795,
+      "nn_utility": 0.8361,
+      "mdl_eff": 0.82971,
+      "hjb_safety": 0.94843,
       "rank": 75
     },
     {
@@ -1704,10 +1704,10 @@
         0.86,
         0.8356
       ],
-      "v4000_utility": 0.83615,
-      "nn_utility": 0.83404,
-      "mdl_eff": 0.82758,
-      "hjb_safety": 0.94823,
+      "v4000_utility": 0.83737,
+      "nn_utility": 0.83561,
+      "mdl_eff": 0.82935,
+      "hjb_safety": 0.94819,
       "rank": 76
     },
     {
@@ -1726,10 +1726,10 @@
         0.95,
         0.809
       ],
-      "v4000_utility": 0.83603,
-      "nn_utility": 0.83272,
-      "mdl_eff": 0.82137,
-      "hjb_safety": 0.94628,
+      "v4000_utility": 0.83711,
+      "nn_utility": 0.83398,
+      "mdl_eff": 0.8232,
+      "hjb_safety": 0.94622,
       "rank": 77
     },
     {
@@ -1748,10 +1748,10 @@
         0.86,
         0.8342
       ],
-      "v4000_utility": 0.83558,
-      "nn_utility": 0.83357,
-      "mdl_eff": 0.82724,
-      "hjb_safety": 0.94799,
+      "v4000_utility": 0.83679,
+      "nn_utility": 0.83512,
+      "mdl_eff": 0.829,
+      "hjb_safety": 0.94795,
       "rank": 78
     },
     {
@@ -1770,10 +1770,10 @@
         0.95,
         0.8076
       ],
-      "v4000_utility": 0.83546,
-      "nn_utility": 0.83225,
-      "mdl_eff": 0.82103,
-      "hjb_safety": 0.94603,
+      "v4000_utility": 0.83653,
+      "nn_utility": 0.83349,
+      "mdl_eff": 0.82284,
+      "hjb_safety": 0.94598,
       "rank": 79
     },
     {
@@ -1792,10 +1792,10 @@
         0.86,
         0.8328
       ],
-      "v4000_utility": 0.83501,
-      "nn_utility": 0.83309,
-      "mdl_eff": 0.8269,
-      "hjb_safety": 0.94776,
+      "v4000_utility": 0.83621,
+      "nn_utility": 0.83463,
+      "mdl_eff": 0.82864,
+      "hjb_safety": 0.94771,
       "rank": 80
     },
     {
@@ -1814,10 +1814,10 @@
         0.95,
         0.8062
       ],
-      "v4000_utility": 0.83489,
-      "nn_utility": 0.83178,
-      "mdl_eff": 0.82068,
-      "hjb_safety": 0.94579,
+      "v4000_utility": 0.83595,
+      "nn_utility": 0.833,
+      "mdl_eff": 0.82248,
+      "hjb_safety": 0.94573,
       "rank": 81
     },
     {
@@ -1836,10 +1836,10 @@
         0.86,
         0.8314
       ],
-      "v4000_utility": 0.83444,
-      "nn_utility": 0.83262,
-      "mdl_eff": 0.82656,
-      "hjb_safety": 0.94752,
+      "v4000_utility": 0.83563,
+      "nn_utility": 0.83414,
+      "mdl_eff": 0.82829,
+      "hjb_safety": 0.94747,
       "rank": 82
     },
     {
@@ -1858,10 +1858,10 @@
         0.95,
         0.8048
       ],
-      "v4000_utility": 0.83433,
-      "nn_utility": 0.83131,
-      "mdl_eff": 0.82033,
-      "hjb_safety": 0.94554,
+      "v4000_utility": 0.83537,
+      "nn_utility": 0.83251,
+      "mdl_eff": 0.82212,
+      "hjb_safety": 0.94548,
       "rank": 83
     },
     {
@@ -1880,10 +1880,10 @@
         0.86,
         0.83
       ],
-      "v4000_utility": 0.83388,
-      "nn_utility": 0.83215,
-      "mdl_eff": 0.82621,
-      "hjb_safety": 0.94728,
+      "v4000_utility": 0.83505,
+      "nn_utility": 0.83364,
+      "mdl_eff": 0.82793,
+      "hjb_safety": 0.94723,
       "rank": 84
     },
     {
@@ -1902,10 +1902,10 @@
         0.86,
         0.8286
       ],
-      "v4000_utility": 0.83331,
-      "nn_utility": 0.83167,
-      "mdl_eff": 0.82587,
-      "hjb_safety": 0.94704,
+      "v4000_utility": 0.83447,
+      "nn_utility": 0.83315,
+      "mdl_eff": 0.82757,
+      "hjb_safety": 0.94699,
       "rank": 85
     },
     {
@@ -1924,10 +1924,10 @@
         0.86,
         0.8272
       ],
-      "v4000_utility": 0.83274,
-      "nn_utility": 0.83119,
-      "mdl_eff": 0.82553,
-      "hjb_safety": 0.94679,
+      "v4000_utility": 0.83389,
+      "nn_utility": 0.83266,
+      "mdl_eff": 0.82722,
+      "hjb_safety": 0.94675,
       "rank": 86
     },
     {
@@ -1946,10 +1946,10 @@
         0.95,
         0.8006
       ],
-      "v4000_utility": 0.83262,
-      "nn_utility": 0.82989,
-      "mdl_eff": 0.81929,
-      "hjb_safety": 0.9448,
+      "v4000_utility": 0.83363,
+      "nn_utility": 0.83104,
+      "mdl_eff": 0.82103,
+      "hjb_safety": 0.94474,
       "rank": 87
     },
     {
@@ -1968,10 +1968,10 @@
         0.86,
         0.8258
       ],
-      "v4000_utility": 0.83217,
-      "nn_utility": 0.83072,
-      "mdl_eff": 0.82518,
-      "hjb_safety": 0.94655,
+      "v4000_utility": 0.83331,
+      "nn_utility": 0.83216,
+      "mdl_eff": 0.82686,
+      "hjb_safety": 0.94651,
       "rank": 88
     },
     {
@@ -1990,10 +1990,10 @@
         0.86,
         0.8244
       ],
-      "v4000_utility": 0.8316,
-      "nn_utility": 0.83024,
-      "mdl_eff": 0.82484,
-      "hjb_safety": 0.94631,
+      "v4000_utility": 0.83273,
+      "nn_utility": 0.83167,
+      "mdl_eff": 0.8265,
+      "hjb_safety": 0.94626,
       "rank": 89
     },
     {
@@ -2012,10 +2012,10 @@
         0.86,
         0.823
       ],
-      "v4000_utility": 0.83103,
-      "nn_utility": 0.82977,
-      "mdl_eff": 0.8245,
-      "hjb_safety": 0.94606,
+      "v4000_utility": 0.83215,
+      "nn_utility": 0.83118,
+      "mdl_eff": 0.82615,
+      "hjb_safety": 0.94602,
       "rank": 90
     },
     {
@@ -2034,10 +2034,10 @@
         0.86,
         0.8216
       ],
-      "v4000_utility": 0.83046,
-      "nn_utility": 0.82929,
-      "mdl_eff": 0.82415,
-      "hjb_safety": 0.94582,
+      "v4000_utility": 0.83157,
+      "nn_utility": 0.83068,
+      "mdl_eff": 0.82579,
+      "hjb_safety": 0.94577,
       "rank": 91
     },
     {
@@ -2056,10 +2056,10 @@
         0.86,
         0.8202
       ],
-      "v4000_utility": 0.82989,
-      "nn_utility": 0.82881,
-      "mdl_eff": 0.82381,
-      "hjb_safety": 0.94557,
+      "v4000_utility": 0.83099,
+      "nn_utility": 0.83019,
+      "mdl_eff": 0.82543,
+      "hjb_safety": 0.94553,
       "rank": 92
     },
     {
@@ -2078,10 +2078,10 @@
         0.86,
         0.8174
       ],
-      "v4000_utility": 0.82875,
-      "nn_utility": 0.82785,
-      "mdl_eff": 0.82312,
-      "hjb_safety": 0.94508,
+      "v4000_utility": 0.82982,
+      "nn_utility": 0.82919,
+      "mdl_eff": 0.82472,
+      "hjb_safety": 0.94503,
       "rank": 93
     },
     {
@@ -2100,10 +2100,10 @@
         0.86,
         0.8104
       ],
-      "v4000_utility": 0.82589,
-      "nn_utility": 0.82545,
-      "mdl_eff": 0.82139,
-      "hjb_safety": 0.94383,
+      "v4000_utility": 0.8269,
+      "nn_utility": 0.8267,
+      "mdl_eff": 0.82292,
+      "hjb_safety": 0.94378,
       "rank": 94
     },
     {
@@ -2122,10 +2122,10 @@
         0.86,
         0.8034
       ],
-      "v4000_utility": 0.82303,
-      "nn_utility": 0.82304,
-      "mdl_eff": 0.81965,
-      "hjb_safety": 0.94256,
+      "v4000_utility": 0.82397,
+      "nn_utility": 0.8242,
+      "mdl_eff": 0.82112,
+      "hjb_safety": 0.94251,
       "rank": 95
     },
     {
@@ -2144,10 +2144,10 @@
         0.86,
         0.802
       ],
-      "v4000_utility": 0.82245,
-      "nn_utility": 0.82256,
-      "mdl_eff": 0.8193,
-      "hjb_safety": 0.94231,
+      "v4000_utility": 0.82339,
+      "nn_utility": 0.8237,
+      "mdl_eff": 0.82076,
+      "hjb_safety": 0.94225,
       "rank": 96
     },
     {
@@ -2166,10 +2166,10 @@
         0.86,
         0.7992
       ],
-      "v4000_utility": 0.82131,
-      "nn_utility": 0.82159,
-      "mdl_eff": 0.81861,
-      "hjb_safety": 0.94179,
+      "v4000_utility": 0.82221,
+      "nn_utility": 0.82269,
+      "mdl_eff": 0.82003,
+      "hjb_safety": 0.94174,
       "rank": 97
     },
     {
@@ -2188,10 +2188,10 @@
         0.86,
         0.7978
       ],
-      "v4000_utility": 0.82073,
-      "nn_utility": 0.8211,
-      "mdl_eff": 0.81826,
-      "hjb_safety": 0.94153,
+      "v4000_utility": 0.82163,
+      "nn_utility": 0.82219,
+      "mdl_eff": 0.81967,
+      "hjb_safety": 0.94148,
       "rank": 98
     },
     {
@@ -2210,10 +2210,10 @@
         0.86,
         0.7964
       ],
-      "v4000_utility": 0.82016,
-      "nn_utility": 0.82062,
-      "mdl_eff": 0.81791,
-      "hjb_safety": 0.94127,
+      "v4000_utility": 0.82104,
+      "nn_utility": 0.82168,
+      "mdl_eff": 0.81931,
+      "hjb_safety": 0.94122,
       "rank": 99
     },
     {
@@ -2232,10 +2232,10 @@
         0.86,
         0.795
       ],
-      "v4000_utility": 0.81958,
-      "nn_utility": 0.82013,
-      "mdl_eff": 0.81756,
-      "hjb_safety": 0.94101,
+      "v4000_utility": 0.82045,
+      "nn_utility": 0.82118,
+      "mdl_eff": 0.81895,
+      "hjb_safety": 0.94096,
       "rank": 100
     }
   ],
@@ -3119,9 +3119,9 @@
       "sv_academy_net_savings_k": 145.0,
       "feasible": true,
       "note": "Cuts Gemini's 3.5 yrs to 2.5 yrs (saves 1 full yr!) using up to 60 Campus+transfer credits (incl. Core Lab Bio/Chem/Physics prereqs), 72 in-residence cr across 5 sem + 2 summers -> 132 cr (>=124), incl. MATH GU4061/4062, G6211/G6411, Topology, Bayesian, CWR Poetry, CLEN GU4550 Refugee elective, PER RAship.",
-      "v4000_composite": 0.75964,
-      "nn_utility": 0.88575,
-      "hjb_safety": 0.97017
+      "v4000_composite": 0.76112,
+      "nn_utility": 0.88859,
+      "hjb_safety": 0.97015
     },
     {
       "school": "Yale University (EWSP)",
@@ -3137,9 +3137,9 @@
       "sv_academy_net_savings_k": 145.0,
       "feasible": true,
       "note": "SHORTER than Gemini's 3.5 yrs by a full YEAR (-2 semesters!), clears 22.5-25.0 Yale cr + max 18 transfer cr (>=36 cr), completes GSAS ECON 5510-5511 & 5550-5551, MATH 2250/2550/2560/4300, Berlin GMAN S1300-S1400, ENGL 3421/4421 Poetry, ER&M Displaced/Refugee elective, Tobin RAship, and ALL BioE prereqs.",
-      "v4000_composite": 0.75891,
-      "nn_utility": 0.88501,
-      "hjb_safety": 0.97004
+      "v4000_composite": 0.7604,
+      "nn_utility": 0.88788,
+      "hjb_safety": 0.97002
     },
     {
       "school": "Cornell University (A&S)",
@@ -3155,9 +3155,9 @@
       "sv_academy_net_savings_k": 140.0,
       "feasible": true,
       "note": "Transfers up to 60 credits, completes 72-80 Cornell cr in 5 semesters + 2 summers (>=120 cr, >=100 A&S, respecting 20 non-A&S cap on CS/ORIE/BioE!). Pre-approved 8 ECON 6000 PhD courses (6130/6140/6190/6200) count directly toward Econ major; MATH 4130/4140/4530 Real Analysis & Topology; CWR Poetry minor; Einaudi Migrations Scholars / Hatfield RAship.",
-      "v4000_composite": 0.75637,
-      "nn_utility": 0.8833,
-      "hjb_safety": 0.9696
+      "v4000_composite": 0.75786,
+      "nn_utility": 0.88617,
+      "hjb_safety": 0.96957
     },
     {
       "school": "Princeton University",
@@ -3173,9 +3173,9 @@
       "sv_academy_net_savings_k": 135.0,
       "feasible": true,
       "note": "Sophomore transfer clock is fixed at 6 semesters (34 courses for Class of 2028). Uses Campus AABA Calc/Intro placement + Vienna GER 107G Summer 1 + Summer 2 Bendheim/JRCPPF RA + 2 transferred/summer Bio/Chem lab units so every PhD Econ, Real Analysis, Topology, CS, Poetry, Refugee elective (COM 466/GER 214) & BioE prereq fits in 3.0 yrs.",
-      "v4000_composite": 0.73984,
-      "nn_utility": 0.88009,
-      "hjb_safety": 0.96802
+      "v4000_composite": 0.74128,
+      "nn_utility": 0.88284,
+      "hjb_safety": 0.968
     },
     {
       "school": "New York University (CAS)",
@@ -3191,9 +3191,9 @@
       "sv_academy_net_savings_k": 0.0,
       "feasible": true,
       "note": "Transfers up to 64 cr (incl. Core/BioE Bio-Chem-Physics), completes 72-80 NYU credits in 5 semesters + 2 summers (>=128 cr). Fits Joint Econ-Math (18 courses), MATH-UA 325/328 Analysis, Courant MATH-GA / ECON-GA PhD Macro+Metrics (DUS + 3.65 GPA), CWR Poetry minor, Berlin/GERM-UA 111 Refugee elective, C.V. Starr RAship. ZERO deferral allowed at NYU.",
-      "v4000_composite": 0.72457,
-      "nn_utility": 0.87378,
-      "hjb_safety": 0.96653
+      "v4000_composite": 0.72596,
+      "nn_utility": 0.87645,
+      "hjb_safety": 0.96648
     },
     {
       "school": "Princeton University",
@@ -3209,9 +3209,9 @@
       "sv_academy_net_savings_k": 0.0,
       "feasible": true,
       "note": "Leaves out Bio/Chem/ODE BioE prereqs and misses SV Academy 2-yr deferral buffer.",
-      "v4000_composite": 0.67097,
-      "nn_utility": 0.85138,
-      "hjb_safety": 0.94582
+      "v4000_composite": 0.67104,
+      "nn_utility": 0.85152,
+      "hjb_safety": 0.94577
     },
     {
       "school": "Columbia University (GS)",
@@ -3227,27 +3227,9 @@
       "sv_academy_net_savings_k": 0.0,
       "feasible": true,
       "note": "1 full year slower than v4000 2.5-yr optimal path.",
-      "v4000_composite": 0.6652,
-      "nn_utility": 0.85472,
-      "hjb_safety": 0.95041
-    },
-    {
-      "school": "Yale University (EWSP)",
-      "variant": "Gemini Baseline 3.5 Yrs (7 Semesters + 2 Summers)",
-      "years": 3.5,
-      "semesters": 7,
-      "summers": 2,
-      "siepr_signal": 0.975,
-      "stanford_phd_signal": 0.97,
-      "bioe_prereq_cov": 0.55,
-      "math_depth": 0.94,
-      "deferral_years": 0,
-      "sv_academy_net_savings_k": 0.0,
-      "feasible": true,
-      "note": "2 extra semesters vs v4000 2.5-yr Pareto optimum; leaves out explicit BioE sciences.",
-      "v4000_composite": 0.66356,
-      "nn_utility": 0.85348,
-      "hjb_safety": 0.94966
+      "v4000_composite": 0.66556,
+      "nn_utility": 0.8554,
+      "hjb_safety": 0.95037
     },
     {
       "school": "Columbia University (GS)",
@@ -3263,9 +3245,27 @@
       "sv_academy_net_savings_k": 140.0,
       "feasible": true,
       "note": "Hits 64-credit residency minimum in 4 semesters, but Columbia GS Core + Econ-Math + PhD G6000 + BioE causes severe 18-19 cr/sem workload squeeze.",
-      "v4000_composite": 0.66333,
-      "nn_utility": 0.8641,
-      "hjb_safety": 0.95935
+      "v4000_composite": 0.66434,
+      "nn_utility": 0.86604,
+      "hjb_safety": 0.95932
+    },
+    {
+      "school": "Yale University (EWSP)",
+      "variant": "Gemini Baseline 3.5 Yrs (7 Semesters + 2 Summers)",
+      "years": 3.5,
+      "semesters": 7,
+      "summers": 2,
+      "siepr_signal": 0.975,
+      "stanford_phd_signal": 0.97,
+      "bioe_prereq_cov": 0.55,
+      "math_depth": 0.94,
+      "deferral_years": 0,
+      "sv_academy_net_savings_k": 0.0,
+      "feasible": true,
+      "note": "2 extra semesters vs v4000 2.5-yr Pareto optimum; leaves out explicit BioE sciences.",
+      "v4000_composite": 0.66388,
+      "nn_utility": 0.85411,
+      "hjb_safety": 0.94962
     },
     {
       "school": "Cornell University (A&S)",
@@ -3281,9 +3281,9 @@
       "sv_academy_net_savings_k": 0.0,
       "feasible": true,
       "note": "1 full year slower than v4000 2.5-yr optimal plan.",
-      "v4000_composite": 0.66201,
-      "nn_utility": 0.85243,
-      "hjb_safety": 0.95014
+      "v4000_composite": 0.6624,
+      "nn_utility": 0.85317,
+      "hjb_safety": 0.9501
     },
     {
       "school": "Yale University (EWSP)",
@@ -3299,9 +3299,9 @@
       "sv_academy_net_savings_k": 75.0,
       "feasible": true,
       "note": "Mathematically satisfies Yale's 18-credit in-residence minimum in 4 semesters + 2 summers, BUT forces 5.0+ cr/sem overloading with GSAS PhD Econ + BioE sciences -> GPA/HJB risk.",
-      "v4000_composite": 0.65492,
-      "nn_utility": 0.8638,
-      "hjb_safety": 0.9604
+      "v4000_composite": 0.65601,
+      "nn_utility": 0.86588,
+      "hjb_safety": 0.96036
     },
     {
       "school": "New York University (CAS)",
@@ -3317,9 +3317,9 @@
       "sv_academy_net_savings_k": 0.0,
       "feasible": true,
       "note": "Hard to unlock ECON-GA/MATH-GA inside just 4 terms before SIEPR Oct deadline.",
-      "v4000_composite": 0.63498,
-      "nn_utility": 0.85593,
-      "hjb_safety": 0.95733
+      "v4000_composite": 0.63594,
+      "nn_utility": 0.85776,
+      "hjb_safety": 0.95727
     }
   ],
   "lifestyle_gap_fill_20": [
@@ -3337,9 +3337,9 @@
         0.98,
         0.98
       ],
-      "v4000_priority": 0.89693,
-      "nn_utility": 0.88468,
-      "hjb_safety": 0.96994,
+      "v4000_priority": 0.89932,
+      "nn_utility": 0.88756,
+      "hjb_safety": 0.96991,
       "rank": 1
     },
     {
@@ -3356,9 +3356,9 @@
         0.99,
         0.97
       ],
-      "v4000_priority": 0.89136,
-      "nn_utility": 0.88249,
-      "hjb_safety": 0.968,
+      "v4000_priority": 0.8936,
+      "nn_utility": 0.88507,
+      "hjb_safety": 0.96797,
       "rank": 2
     },
     {
@@ -3375,9 +3375,9 @@
         0.95,
         0.97
       ],
-      "v4000_priority": 0.89061,
-      "nn_utility": 0.88076,
-      "hjb_safety": 0.96796,
+      "v4000_priority": 0.89287,
+      "nn_utility": 0.88345,
+      "hjb_safety": 0.96794,
       "rank": 3
     },
     {
@@ -3395,9 +3395,9 @@
         0.92,
         0.96
       ],
-      "v4000_priority": 0.88823,
-      "nn_utility": 0.87738,
-      "hjb_safety": 0.96758,
+      "v4000_priority": 0.89051,
+      "nn_utility": 0.88019,
+      "hjb_safety": 0.96756,
       "rank": 4
     },
     {
@@ -3414,9 +3414,9 @@
         0.93,
         0.95
       ],
-      "v4000_priority": 0.88563,
-      "nn_utility": 0.87475,
-      "hjb_safety": 0.96684,
+      "v4000_priority": 0.88791,
+      "nn_utility": 0.87758,
+      "hjb_safety": 0.96681,
       "rank": 5
     },
     {
@@ -3433,9 +3433,9 @@
         0.98,
         0.95
       ],
-      "v4000_priority": 0.88524,
-      "nn_utility": 0.87737,
-      "hjb_safety": 0.96613,
+      "v4000_priority": 0.88739,
+      "nn_utility": 0.87988,
+      "hjb_safety": 0.9661,
       "rank": 6
     },
     {
@@ -3452,9 +3452,9 @@
         0.97,
         0.95
       ],
-      "v4000_priority": 0.88437,
-      "nn_utility": 0.87618,
-      "hjb_safety": 0.96586,
+      "v4000_priority": 0.88654,
+      "nn_utility": 0.87874,
+      "hjb_safety": 0.96583,
       "rank": 7
     },
     {
@@ -3471,9 +3471,9 @@
         0.94,
         0.95
       ],
-      "v4000_priority": 0.88295,
-      "nn_utility": 0.87247,
-      "hjb_safety": 0.96589,
+      "v4000_priority": 0.88521,
+      "nn_utility": 0.87528,
+      "hjb_safety": 0.96587,
       "rank": 8
     },
     {
@@ -3490,9 +3490,9 @@
         0.91,
         0.96
       ],
-      "v4000_priority": 0.88215,
-      "nn_utility": 0.87157,
-      "hjb_safety": 0.96564,
+      "v4000_priority": 0.8844,
+      "nn_utility": 0.87438,
+      "hjb_safety": 0.96562,
       "rank": 9
     },
     {
@@ -3509,9 +3509,9 @@
         0.95,
         0.94
       ],
-      "v4000_priority": 0.88027,
-      "nn_utility": 0.87401,
-      "hjb_safety": 0.96444,
+      "v4000_priority": 0.88233,
+      "nn_utility": 0.87638,
+      "hjb_safety": 0.96441,
       "rank": 10
     },
     {
@@ -3528,9 +3528,9 @@
         0.94,
         0.93
       ],
-      "v4000_priority": 0.87957,
-      "nn_utility": 0.8745,
-      "hjb_safety": 0.96418,
+      "v4000_priority": 0.88159,
+      "nn_utility": 0.87679,
+      "hjb_safety": 0.96415,
       "rank": 11
     },
     {
@@ -3547,9 +3547,9 @@
         0.93,
         0.94
       ],
-      "v4000_priority": 0.87832,
-      "nn_utility": 0.86873,
-      "hjb_safety": 0.96443,
+      "v4000_priority": 0.8805,
+      "nn_utility": 0.87146,
+      "hjb_safety": 0.9644,
       "rank": 12
     },
     {
@@ -3566,9 +3566,9 @@
         0.92,
         0.94
       ],
-      "v4000_priority": 0.87645,
-      "nn_utility": 0.86655,
-      "hjb_safety": 0.96391,
+      "v4000_priority": 0.87862,
+      "nn_utility": 0.8693,
+      "hjb_safety": 0.96388,
       "rank": 13
     },
     {
@@ -3585,9 +3585,9 @@
         0.93,
         0.93
       ],
-      "v4000_priority": 0.87511,
-      "nn_utility": 0.86409,
-      "hjb_safety": 0.96388,
+      "v4000_priority": 0.87732,
+      "nn_utility": 0.86694,
+      "hjb_safety": 0.96384,
       "rank": 14
     },
     {
@@ -3604,9 +3604,9 @@
         0.91,
         0.94
       ],
-      "v4000_priority": 0.87499,
-      "nn_utility": 0.86554,
-      "hjb_safety": 0.96342,
+      "v4000_priority": 0.87713,
+      "nn_utility": 0.86825,
+      "hjb_safety": 0.96339,
       "rank": 15
     },
     {
@@ -3623,9 +3623,9 @@
         0.93,
         0.92
       ],
-      "v4000_priority": 0.87158,
-      "nn_utility": 0.86425,
-      "hjb_safety": 0.96208,
+      "v4000_priority": 0.87361,
+      "nn_utility": 0.86674,
+      "hjb_safety": 0.96205,
       "rank": 16
     },
     {
@@ -3642,9 +3642,9 @@
         0.94,
         0.91
       ],
-      "v4000_priority": 0.8697,
-      "nn_utility": 0.86426,
-      "hjb_safety": 0.96123,
+      "v4000_priority": 0.87162,
+      "nn_utility": 0.86654,
+      "hjb_safety": 0.9612,
       "rank": 17
     },
     {
@@ -3661,9 +3661,9 @@
         0.94,
         0.92
       ],
-      "v4000_priority": 0.86828,
-      "nn_utility": 0.86024,
-      "hjb_safety": 0.96112,
+      "v4000_priority": 0.87031,
+      "nn_utility": 0.86277,
+      "hjb_safety": 0.96109,
       "rank": 18
     },
     {
@@ -3680,9 +3680,9 @@
         0.9,
         0.91
       ],
-      "v4000_priority": 0.86382,
-      "nn_utility": 0.86016,
-      "hjb_safety": 0.95897,
+      "v4000_priority": 0.86563,
+      "nn_utility": 0.86228,
+      "hjb_safety": 0.95894,
       "rank": 19
     },
     {
@@ -3699,10 +3699,516 @@
         0.89,
         0.88
       ],
-      "v4000_priority": 0.85183,
-      "nn_utility": 0.84646,
-      "hjb_safety": 0.95537,
+      "v4000_priority": 0.85357,
+      "nn_utility": 0.84868,
+      "hjb_safety": 0.95533,
       "rank": 20
+    }
+  ],
+  "mundane_luxury_domains": [
+    {
+      "id": "LUX-05",
+      "name": "Luxury Bed Sheets, Eiderdown Duvets & Pillow Architecture",
+      "ritual": "1/3 of Human Lifespan Rest Interface",
+      "tier0": "Kirkland 680-TC Pima Cotton or LL Bean Pima Percale + Clean Cervical Pillow",
+      "mid_craft": "Brooklinen Luxe Core Sateen / Boll & Branch Signature Hemmed / Cozy Earth Bamboo",
+      "tier_apex": "Sferra Giza 45 Percale or Sateen / Frette Triplo Bourdon / Yves Delorme Triomphe + Eight Sleep Thermal Matrix + Hungarian Goose Down / Icelandic Eiderdown",
+      "formula_rationale": "True single-ply Giza 45 (37mm+ staple) breathes sharply better than multi-ply high thread-count marketing tricks (1,200 TC twisted short fiber traps heat).",
+      "score_inputs": [
+        0.99,
+        0.98,
+        0.97,
+        0.96,
+        0.94,
+        0.94
+      ],
+      "v4000_priority": 0.89488,
+      "nn_utility": 0.88565,
+      "hjb_safety": 0.96866,
+      "rank": 1
+    },
+    {
+      "id": "LUX-21",
+      "name": "Luxury Desk Hardware, Topre Keyboards, Desk Mats & GaN Power",
+      "ritual": "8+ Hr Daily Research & Code Command Surface",
+      "tier0": "Logitech MX Keys/Master 3S + Anker 100W GaN Charger + Felt Pad",
+      "mid_craft": "HHKB Professional HYBRID Type-S / Realforce R3 Topre Electro-Capacitive + Grovemade Merino Wool Desk Pad + Nomad Kevlar Cables",
+      "tier_apex": "Herman Miller Aeron Onyx Fully Loaded / Humanscale Freedom Headrest + Custom Brass Gasket Mechanical / HHKB Studio + Apple Studio Display / Pro Display XDR + Connolly Leather Desk Blotter",
+      "formula_rationale": "45g Topre electro-capacitive rubber domes give velvety bottom-out damping with whisper acoustics across 10M+ code keystrokes.",
+      "score_inputs": [
+        0.99,
+        0.95,
+        0.96,
+        0.98,
+        0.92,
+        0.96
+      ],
+      "v4000_priority": 0.89251,
+      "nn_utility": 0.88227,
+      "hjb_safety": 0.96812,
+      "rank": 2
+    },
+    {
+      "id": "LUX-15",
+      "name": "Luxury Finishing Pantry: Salt, Olive Oil, Cultured Butter & Matcha",
+      "ritual": "Micro-Ingredients Elevating 3-Ingredient Home Meals",
+      "tier0": "Kerrygold Irish Butter + Costco Toscana EVOO + Diamond Crystal Kosher Salt",
+      "mid_craft": "Maldon Sea Salt Flakes / Le Saunier de Camargue Fleur de Sel + Graza Drizzle + Ippodo Ikuyo Matcha",
+      "tier_apex": "Maison Bordier Demi-Sel Seaweed Butter (Brittany) / Beurre d'\u00c9chir\u00e9 AOP + Lorenzo #5 or Ch\u00e2teau d'Estoublon Olive Oil + Ippodo Ummon-no-mukashi + Peugeot Paris Walnut Mill + Kikkoman/Yamaroku 4-Yr Cedar Barrel Shoyu",
+      "formula_rationale": "High-polyphenol single-harvest olive oil (>500 mg/kg) and hand-kneaded wooden-baratte cultured butter deliver restaurant depth for $3/serving.",
+      "score_inputs": [
+        0.97,
+        0.96,
+        0.97,
+        0.95,
+        0.94,
+        0.97
+      ],
+      "v4000_priority": 0.89203,
+      "nn_utility": 0.88234,
+      "hjb_safety": 0.96769,
+      "rank": 3
+    },
+    {
+      "id": "LUX-01",
+      "name": "Luxury Toothpaste, Nano-Hydroxyapatite & Oral Alchemy",
+      "ritual": "Morning & Night Oral Care (2x Daily)",
+      "tier0": "Davids Sensitive+ Nano-Hydroxyapatite or Boka Ela Mint (~$10)",
+      "mid_craft": "Marvis Classic Strong / Jasmin Mint or Euthymol (Vintage Tube Heritage)",
+      "tier_apex": "Sangi Apagard Premio (Medical mHAP Enamel Remineralization) / Officine Universelle Buly 1803 Opiat Dentaire / Selahatin Whitening Eukalyptus / Theodent 300 (Rennou)",
+      "formula_rationale": "Combines bioactive calcium-phosphate Ca10(PO4)6(OH)2 remineralization (mHAP) with zero-SLS low-abrasion silica and botanical oils instead of synthetic detergent burn.",
+      "score_inputs": [
+        0.99,
+        0.94,
+        0.97,
+        0.96,
+        0.91,
+        0.98
+      ],
+      "v4000_priority": 0.89143,
+      "nn_utility": 0.88158,
+      "hjb_safety": 0.96757,
+      "rank": 4
+    },
+    {
+      "id": "LUX-03",
+      "name": "Luxury Pajamas, Nocturnal Silk & Heirloom Sleepwear",
+      "ritual": "7.5\u20138.5 Hr Daily Thermal & Sleep Microclimate",
+      "tier0": "Uniqlo Ultra-Stretch Modal / Muji Dual-Layer Organic Gauze Cotton PJs",
+      "mid_craft": "Eberjey Gisele Tencel Modal / Sunspel Two-Fold Cotton Poplin / Desmond & Dempsey Sansindo Tiger Print Cotton",
+      "tier_apex": "Derek Rose Savile Silk (19-momme Satin) or Basel Micro-Modal / Zimmerli of Switzerland Sea Island Cotton & Pure Silk / Hanro Woolen-Silk / Olivia von Halle 19\u201322 momme Mulberry Silk / Lunya Washable Silk",
+      "formula_rationale": "Grade 6A long-strand mulberry silk, Tencel micro-modal, and West Indian Sea Island cotton minimize nocturnal skin shear and sweat-point thermal oscillation (zero polyester trap).",
+      "score_inputs": [
+        0.98,
+        0.97,
+        0.96,
+        0.94,
+        0.93,
+        0.95
+      ],
+      "v4000_priority": 0.89075,
+      "nn_utility": 0.88271,
+      "hjb_safety": 0.96724,
+      "rank": 5
+    },
+    {
+      "id": "LUX-04",
+      "name": "Luxury Bath Towels, Japanese Imabari Gauze & Atelier Robes",
+      "ritual": "Post-Shower Hydro-Absorption",
+      "tier0": "Costco Charisma / IKEA/Target Threshold Heavyweight Cotton or Brooklinen Super-Plush",
+      "mid_craft": "Kontex Kontex Imabari Cotton-Gauze / Tekla Fabrics Organic Terry / Parachute Classic Turkish",
+      "tier_apex": "Abyss & Habidecor Super Pile (700 gsm Giza 70 Extra-Long-Staple Egyptian Cotton) / Frette Unito / Sferra Bello / Derek Rose Hooded Cotton-Velour Robe",
+      "formula_rationale": "700 gsm single-ply Giza 70 twisted loops maximize capillary draw without fabric softener glaze (softeners ruin cotton absorbency).",
+      "score_inputs": [
+        0.98,
+        0.96,
+        0.97,
+        0.95,
+        0.92,
+        0.95
+      ],
+      "v4000_priority": 0.8905,
+      "nn_utility": 0.88148,
+      "hjb_safety": 0.96732,
+      "rank": 6
+    },
+    {
+      "id": "LUX-12",
+      "name": "Luxury Daily Coffee Mugs, Matcha Chawan & Crystal Water Glassware",
+      "ritual": "Every Sip From Water to Ceremonial Tea",
+      "tier0": "Duralex Picardie Tempered Tumblers + Simple White Porcelain (~$25 set)",
+      "mid_craft": "Hasami Porcelain (Nagasaki) Natural Clay Mugs / Fellow Carter Move Ceramic-Lined Tumbler / Iittala Kastehelmi",
+      "tier_apex": "Kimura Glass (Tokyo Thin-Rim) Bambi/Compact / Zalto Denk'Art Universal / Baccarat Harmonie Tumbler / Bespoke Raku Chawan + Snow Peak Double-Wall Titanium Mug",
+      "formula_rationale": "Ultra-thin rim geometry (~0.8 mm Kimura/Zalto) directs liquid across tongue receptors cleanly; non-reactive ceramic liners eliminate metallic espresso off-notes.",
+      "score_inputs": [
+        0.98,
+        0.94,
+        0.95,
+        0.96,
+        0.93,
+        0.96
+      ],
+      "v4000_priority": 0.88928,
+      "nn_utility": 0.88032,
+      "hjb_safety": 0.96696,
+      "rank": 7
+    },
+    {
+      "id": "LUX-06",
+      "name": "Luxury Hand Soap, Rinse-Free Gels & Countertop Wash",
+      "ritual": "10\u201315x Daily Sensory Micro-Breaks",
+      "tier0": "Method / Mrs. Meyer's Refill or CeraVe Hydrating Cleanser Bottle",
+      "mid_craft": "Aesop Resurrection Aromatique Hand Wash / Malin+Goetz Bergamot / Grown Alchemist Sweet Orange",
+      "tier_apex": "Byredo Suede Rinse-Free + Hand Wash / Le Labo Hinoki / Diptyque Softening Hand Wash / Santa Maria Novella Melograno Liquid Soap / Officine Buly Savon Superfin",
+      "formula_rationale": "Mandarin rind, rosemary leaf, and hinoki oil turn mandatory hand hygiene into a 15-second olfactory reset without barrier cracking.",
+      "score_inputs": [
+        0.99,
+        0.93,
+        0.92,
+        0.94,
+        0.95,
+        0.97
+      ],
+      "v4000_priority": 0.8881,
+      "nn_utility": 0.88164,
+      "hjb_safety": 0.96619,
+      "rank": 8
+    },
+    {
+      "id": "LUX-16",
+      "name": "Luxury Fountain Pens, Pencils & Archival Writing Paper",
+      "ritual": "Equations, Proofs, Poetry Drafts & Journaling",
+      "tier0": "Uni-ball Jetstream 0.5 / Muji 0.38 Gel + Rhodia DotPad (~$8)",
+      "mid_craft": "Pilot Custom 823 (Amber 14k Gold Vacuum Filler) + Blackwing 602 Pencils + Midori MD Cotton Paper",
+      "tier_apex": "Namiki Yukari Urushi / Montblanc Meisterst\u00fcck 149 Gold-Trim / Graf von Faber-Castell Classic Pernambuco + Smythson Panama Nile-Blue Featherweight Notebook + Iroshizuku Tsuki-yo Ink",
+      "formula_rationale": "Zero-pressure 14k/18k gold nib ink flow removes wrist strain during long mathematical derivations; acid-free cotton rag preserves manuscript contrast cleanly.",
+      "score_inputs": [
+        0.95,
+        0.93,
+        0.96,
+        0.97,
+        0.95,
+        0.95
+      ],
+      "v4000_priority": 0.88744,
+      "nn_utility": 0.87678,
+      "hjb_safety": 0.96669,
+      "rank": 9
+    },
+    {
+      "id": "LUX-22",
+      "name": "Luxury Water Vessels, Double-Wall Titanium & Filtration Pitchers",
+      "ritual": "Clean Hydration Without Microplastic Leaching",
+      "tier0": "Owala FreeSip Stainless / clearly-filtered Pitcher or Reverse-Osmosis Countertop",
+      "mid_craft": "Fellow Carter Cold / LARQ PureVis 2 UV-C Self-Cleaning Bottle / Kinto Active Tumbler",
+      "tier_apex": "Snow Peak Kanpai Double-Wall Titanium Vessel / Stelton Cylinda Line / Whole-Home Carbon + RO Mineral Remineralizer (Bluevua RO100ROPOT Glass) + Berglass Glass Carafe",
+      "formula_rationale": "Borosilicate glass carafes and medical-grade titanium avoid endocrine phthalates and taste taint entirely.",
+      "score_inputs": [
+        0.98,
+        0.91,
+        0.98,
+        0.97,
+        0.89,
+        0.97
+      ],
+      "v4000_priority": 0.88701,
+      "nn_utility": 0.87609,
+      "hjb_safety": 0.96656,
+      "rank": 10
+    },
+    {
+      "id": "LUX-08",
+      "name": "Luxury Socks, Undershirts & Invisible Base Layers",
+      "ritual": "All-Day Skin-Contact Armor",
+      "tier0": "Uniqlo AIRism Mesh Undershirt + Darn Tough Merino Cushion Socks",
+      "mid_craft": "CDLP Lyocell Boxers / Sunspel Superfine Cotton Tees / Falke No. 13 Pima or Airport Socks",
+      "tier_apex": "Zimmerli of Switzerland Richelieu & 252 Royal Classic / Bresciani Over-the-Calf 100% Cashmere-Silk or Fil d'Ecosse / Pantherella Danvers Merino / Schiesser Revival",
+      "formula_rationale": "Two-fold mercerized Fil d'Ecosse and fine-gauge Tencel wick moisture silently inside Goodyear-welted shoes and tailoring.",
+      "score_inputs": [
+        0.97,
+        0.94,
+        0.96,
+        0.95,
+        0.9,
+        0.96
+      ],
+      "v4000_priority": 0.88602,
+      "nn_utility": 0.87701,
+      "hjb_safety": 0.966,
+      "rank": 11
+    },
+    {
+      "id": "LUX-23",
+      "name": "Luxury Sunglasses, Optical Acetates & Japanese Titanium Frames",
+      "ritual": "Visual Clarity & Facial Framing Outdoors",
+      "tier0": "Zenni/Warby Acetate polarized or Vintage Ray-Ban B&L Wayfarer",
+      "mid_craft": "Persol 714/649 Mineral Glass (Barberini) / Oliver Peoples Gregory Peck / Garrett Leight",
+      "tier_apex": "Jacques Marie Mage (Takiron Japanese 10mm Acetate & Sterling Hinges) / Masunaga 1905 Titanium / Matsuda M3023 / Barton Perreira + Barberini Photochromic Polarized Mineral Glass",
+      "formula_rationale": "Mineral glass lenses deliver Abb\u00e9-number ~58 chromatic sharpness without micro-scratching inside jacket pockets.",
+      "score_inputs": [
+        0.93,
+        0.93,
+        0.97,
+        0.95,
+        0.96,
+        0.95
+      ],
+      "v4000_priority": 0.88541,
+      "nn_utility": 0.87492,
+      "hjb_safety": 0.96596,
+      "rank": 12
+    },
+    {
+      "id": "LUX-20",
+      "name": "Luxury Sleep Masks, Acoustics Earplugs & Flight Amenity Kits",
+      "ritual": "REM Architecture in Hotels, Dorms & Red-Eyes",
+      "tier0": "Mack's Foam Earplugs + Manta PRO Molded 100% Blackout Eye Mask",
+      "mid_craft": "Loop Quiet 2 Silicone Earplugs + Slip Contour Pure Silk Sleep Mask + Rimowa Amenity Pouch",
+      "tier_apex": "Ozlo Sleepbuds (Zero-Pressure Acoustic Masking) / Custom-Molded Westone Musician Plugs + Lunya Washable Silk Pillow & Eye Kit + Trtl/Pluto Travel Headrest + Acqua di Parma Travel Atomizer",
+      "formula_rationale": "Deep eye-cup cavities protect REM rapid eye movement lashes while blocking 100% photon leakage past the nasal bridge.",
+      "score_inputs": [
+        0.95,
+        0.94,
+        0.95,
+        0.96,
+        0.91,
+        0.97
+      ],
+      "v4000_priority": 0.88508,
+      "nn_utility": 0.8752,
+      "hjb_safety": 0.9658,
+      "rank": 13
+    },
+    {
+      "id": "LUX-18",
+      "name": "Luxury Lip Balm, Barrier Creams & Invisible Daily SPF",
+      "ritual": "Photo-Aging Prevention & Wind/Cleanroom Barrier",
+      "tier0": "La Roche-Posay Anthelios Melt-In + Aquaphor Healing Ointment ($15)",
+      "mid_craft": "EltaMD UV Clear Broad-Spectrum SPF 46 / Skinbetter Tone Smart + Jack Black Intense Therapy Lip Balm SPF 25",
+      "tier_apex": "La Roche-Posay UVmune 400 (EU Mexoryl 400) / SkinCeuticals C E Ferulic + Shiseido Anessa Perfect UV Milk + Augustinus Bader The Lip Balm / Sisley Confort Extr\u00eame L\u00e8vres",
+      "formula_rationale": "Mexoryl 400 covers ultra-long UVA (380\u2013400 nm) responsible for dermal elastosis while remaining weightless under indoor & outdoor light.",
+      "score_inputs": [
+        0.98,
+        0.91,
+        0.98,
+        0.94,
+        0.89,
+        0.97
+      ],
+      "v4000_priority": 0.88505,
+      "nn_utility": 0.87584,
+      "hjb_safety": 0.96564,
+      "rank": 14
+    },
+    {
+      "id": "LUX-24",
+      "name": "Luxury Luggage, Weekender Holdalls & Bridle Leather Small Goods",
+      "ritual": "Frictionless Transit From Campus to SFO/JFK/ZRH",
+      "tier0": "Travelpro Platinum Elite Carry-On + Bellroy Transit Backpack (~$220)",
+      "mid_craft": "Tumi Alpha International Expandable / Briggs & Riley Baseline (Lifetime Guarantee) + Peak Design Tech Pouch",
+      "tier_apex": "Rimowa Classic or Original Cabin (Anodized Aluminum) / Globe-Trotter Centenary Vulcanized Fibreboard / Goyard Boeing 45 Weekender / Frank Clegg English Bridle Leather Zip-Top Dopp & Briefcase",
+      "formula_rationale": "Multiwheel Hinomoto silent bearings + extruded aluminum corners survive cargo bays for decades while patinaing gracefully.",
+      "score_inputs": [
+        0.92,
+        0.94,
+        0.96,
+        0.96,
+        0.96,
+        0.94
+      ],
+      "v4000_priority": 0.88456,
+      "nn_utility": 0.87382,
+      "hjb_safety": 0.96585,
+      "rank": 15
+    },
+    {
+      "id": "LUX-17",
+      "name": "Luxury House Slippers & Barefoot Wool Indoor Footwear",
+      "ritual": "Morning Floor Shock & Evening Transition",
+      "tier0": "LL Bean Wicked Good Moccasins or Bombas Gripper Slippers",
+      "mid_craft": "Glerups Boiled Merino Wool Slip-On (Leather Sole) or Haflinger Boiled Wool",
+      "tier_apex": "Derek Rose Suede Travel Slippers / Birkenstock Boston Shearling Mocha / Brunello Cucinelli Suede House Mules / Charvet Cashmere Travel Slippers in Pouch",
+      "formula_rationale": "100% felted Gotland/Merino wool thermoregulates barefoot without sweat buildup and molds anatomically within two weeks.",
+      "score_inputs": [
+        0.97,
+        0.94,
+        0.95,
+        0.95,
+        0.89,
+        0.96
+      ],
+      "v4000_priority": 0.88455,
+      "nn_utility": 0.876,
+      "hjb_safety": 0.96554,
+      "rank": 16
+    },
+    {
+      "id": "LUX-09",
+      "name": "Luxury Showerheads, Mineral Bath Filters & Hinoki Accessories",
+      "ritual": "Water Quality & Dermatological Recovery",
+      "tier0": "AquaBliss KDF-55 Inline Vitamin-C Filter Cartridge (~$35)",
+      "mid_craft": "Jolie Filtered Showerhead (KDF-55 + Calcium Sulfite Chlorine Trap) or Canopy Filtered Handheld",
+      "tier_apex": "Hansgrohe Raindance PowderRain / Dornbracht Horizontal Shower + Japanese Kiso Hinoki Bath Stool & Pail (TOTO / Matsunoya)",
+      "formula_rationale": "Stripping free chlorine & heavy-metal trace chelates prevents hair-cuticle lifting and post-shower scalp dryness far better than shampoo changes alone.",
+      "score_inputs": [
+        0.96,
+        0.95,
+        0.96,
+        0.94,
+        0.89,
+        0.95
+      ],
+      "v4000_priority": 0.88384,
+      "nn_utility": 0.87535,
+      "hjb_safety": 0.96532,
+      "rank": 17
+    },
+    {
+      "id": "LUX-11",
+      "name": "Luxury Deodorant, Body Powder & Underarm Chemistry",
+      "ritual": "Fragrance-Safe Zero-Stain Freshness",
+      "tier0": "Arm & Hammer Essentials Rosemary Lavender or Native Charcoal (~$7)",
+      "mid_craft": "Salt & Stone Santal & Vetiver Gel / Corpus Naturals No. Green / Malin+Goetz Eucalyptus",
+      "tier_apex": "Aesop Herbal Roll-On Deodorant / Acqua di Parma Colonia Stick / Santa Maria Novella Iris Talcum Powder / Chanel Bleu or Dior Eau Sauvage Alcohol-Free Stick",
+      "formula_rationale": "Zinc ricinoleate and witch hazel neutralize bacteria without aluminum-chlorohydrate yellow shirt staining or clashing with niche extraits.",
+      "score_inputs": [
+        0.98,
+        0.9,
+        0.94,
+        0.95,
+        0.91,
+        0.97
+      ],
+      "v4000_priority": 0.88347,
+      "nn_utility": 0.87535,
+      "hjb_safety": 0.9651,
+      "rank": 18
+    },
+    {
+      "id": "LUX-19",
+      "name": "Luxury Nail Clippers, Grooming Scissors, Combs & Umbrellas",
+      "ritual": "Tactile Precision Tools Built for 40 Years",
+      "tier0": "Seki Edge SS-106 Stainless Nail Clipper ($18) + Repel Windproof Umbrella",
+      "mid_craft": "Suwada Classic Blacksmith Nail Nippers (Niigata Japan) + Kent 20T Hand-Sawn Pocket Comb + Davek Solo Umbrella",
+      "tier_apex": "Suwada Mirror-Finish Black Steel Set / Zwilling Twinox Forged Kit / Abbeyhorn Hand-Carved Oxhorn Shoe Horn / Mason Pearson Popular Boar-Bristle Brush / Fox Umbrellas Whangee Chestnut Handle / Swaine Adeney Brigg Malacca",
+      "formula_rationale": "Hand-sawn vulcanized rubber or horn combs have zero injection-mold seam burrs that shred hair cuticles; high-carbon Japanese clippers shear rather than crush keratin.",
+      "score_inputs": [
+        0.91,
+        0.92,
+        0.97,
+        0.99,
+        0.93,
+        0.96
+      ],
+      "v4000_priority": 0.88322,
+      "nn_utility": 0.86974,
+      "hjb_safety": 0.96588,
+      "rank": 19
+    },
+    {
+      "id": "LUX-10",
+      "name": "Luxury Toiletry & Tissue Rituals (Toilet Paper, Bathroom Drops, Tissues)",
+      "ritual": "Discreet Residential Hospitality",
+      "tier0": "Costco Kirkland Soft / Who Gives A Crap 100% Bamboo + DIY Essential Citrus Spray",
+      "mid_craft": "TOTO S7A Heated Bidet Seat + Poo-Pourri / Grow Fragrance Botanics",
+      "tier_apex": "Aesop Post-Poo Drops (Tangerine/Ylang-Ylang) / Renova Black or Silk Tissue + Japanese Nepia Nose Celeb Hydrating Box Tissues + TOTO Neorest NX2 + Buly Alabaster Scented Stone",
+      "formula_rationale": "Sorbic-acid & plant-glycerin infused Nepia tissues prevent winter cold chafing; Post-Poo Drops neutralize sulfur volatiles cleanly without aerosol propellant.",
+      "score_inputs": [
+        0.97,
+        0.91,
+        0.93,
+        0.92,
+        0.94,
+        0.97
+      ],
+      "v4000_priority": 0.88282,
+      "nn_utility": 0.87657,
+      "hjb_safety": 0.96451,
+      "rank": 20
+    },
+    {
+      "id": "LUX-14",
+      "name": "Luxury Laundry Care, Detergent & Solid-Wood Cedar Hangers",
+      "ritual": "Preserving Fine Wool, Silk & Suit Shoulder Drape",
+      "tier0": "Tide Free & Gentle + Cedar Rings + Wide Plastic Shoulder Inserts",
+      "mid_craft": "The Laundress Wool & Cashmere Shampoo / Heritage Park Fragrance-Free Enzyme + Zara Home Cedar Hangers",
+      "tier_apex": "Kerzon Super Frais / Le Blanc Silk & Linen Wash / Maison Francis Kurkdjian Aqua Universalis Laundry Detergent + Nakata Hangers (Toyooka Japan Carved Beech) & Kirby Allison Sovereign Hangars",
+      "formula_rationale": "Contoured 55mm+ shoulder flares prevent permanent collar-gap dimpling in tailored wool jackets; enzyme-free lanolin washes keep cashmere loft intact.",
+      "score_inputs": [
+        0.94,
+        0.91,
+        0.96,
+        0.97,
+        0.92,
+        0.95
+      ],
+      "v4000_priority": 0.88229,
+      "nn_utility": 0.87137,
+      "hjb_safety": 0.96527,
+      "rank": 21
+    },
+    {
+      "id": "LUX-02",
+      "name": "Luxury Wet Wipes, Micellar Cleansing Cloths & Travel Fresheners",
+      "ritual": "Flight, Gym, Cleanroom & Everyday Pocket Hygiene",
+      "tier0": "WaterWipes 99.9% Pure Water or Shiseido Cotton Squares + Micellar Mini",
+      "mid_craft": "Ursa Major Essential Face Wipes (Individually Wrapped Bamboo + Aloe/Birch) or Herban Essentials Peppermint/Lavender Towelettes",
+      "tier_apex": "Cl\u00e9 de Peau Beaut\u00e9 Refreshing Cleansing Sheets / Chantecaille Pure Rosewater Wipes / La Mer The Cleansing Towelettes + Japanese Imabari Oborotowel Dampened Oshibori (Home Washlet Upgrade: TOTO Neorest)",
+      "formula_rationale": "Alcohol-free biodegradable bamboo/cotton weave with pure hydrosols & humectants avoids stratum-corneum stripping while delivering hotel-grade oshibori freshness in transit.",
+      "score_inputs": [
+        0.96,
+        0.92,
+        0.95,
+        0.93,
+        0.9,
+        0.97
+      ],
+      "v4000_priority": 0.88168,
+      "nn_utility": 0.87378,
+      "hjb_safety": 0.96443,
+      "rank": 22
+    },
+    {
+      "id": "LUX-07",
+      "name": "Luxury Dental Floss, Elixir Mouthwash & Tongue Scrapers",
+      "ritual": "Interdental & Microbiome Finishing",
+      "tier0": "Reach/Oral-B Glide Mint + Stainless U-Shaped Scraper (~$8)",
+      "mid_craft": "Cocofloss Woven Microfiber (Delicious Mint / Coconut) + Dr. Tung's Smart Floss & Copper Scraper",
+      "tier_apex": "Marvis Strong Mint Concentrated Mouthwash (Crystal Flask) / Selahatin Eukalyptus Eau d'Extrait Oral / Buly 1803 Eau de Bouche / Phillips Sonicare Prestige 9900 + Pure Copper Scraper",
+      "formula_rationale": "500+ textured filaments capture biofilm vs slick PTFE tape, while concentrated botanical elixirs dilute cleanly without stinging ethanol.",
+      "score_inputs": [
+        0.97,
+        0.9,
+        0.95,
+        0.95,
+        0.88,
+        0.98
+      ],
+      "v4000_priority": 0.88138,
+      "nn_utility": 0.87244,
+      "hjb_safety": 0.96454,
+      "rank": 23
+    },
+    {
+      "id": "LUX-13",
+      "name": "Luxury Dish Soap, Japanese Tawashi Sponges & Linen Kitchen Towels",
+      "ritual": "Kitchen Cleanliness Without Dermatitis",
+      "tier0": "Seventh Generation Free & Clear + Scotch-Brite Non-Scratch + Flour-Sack Towels",
+      "mid_craft": "Murchison-Hume Australian White Grapefruit Dishwashing Liquid / Mrs. Meyer's Radish Set + Kamenoko Tawashi Palm Brush",
+      "tier_apex": "The Laundress Dish Detergent / Aesop Reverence-Line Utility Kit / Kerzon Place des Vosges + Mauviel Copper Scrubber + Georg Jensen Damask Abild Linen Dish Towels",
+      "formula_rationale": "Kamenoko natural palm bristles dry odor-free in minutes vs damp synthetic foam sponges; flax-linen towels polish stemware lint-free.",
+      "score_inputs": [
+        0.95,
+        0.89,
+        0.94,
+        0.95,
+        0.88,
+        0.98
+      ],
+      "v4000_priority": 0.87753,
+      "nn_utility": 0.86842,
+      "hjb_safety": 0.96341,
+      "rank": 24
     }
   ],
   "prior_archived_domains": [
